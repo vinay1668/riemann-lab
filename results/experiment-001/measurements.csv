@@ -1,0 +1,1045 @@
+case_id,split,category,n,bits,expected_prime,algorithm,verdict,bases_tested,base_limit,witness,factor,assumption,median_ns,raw_ns,classification_mismatch
+exploratory-0007,exploratory,edge,37,6,True,miller_grh_rational,prime,0,0,,,,916,"[2830, 1107, 916, 963, 880, 822, 893]",False
+exploratory-0007,exploratory,edge,37,6,True,miller_grh_conservative,prime,0,0,,,,931,"[2031, 931, 943, 871, 948, 894, 803]",False
+exploratory-0007,exploratory,edge,37,6,True,fixed_base_screen,prime,0,0,,,,1149,"[2016, 2584, 1149, 1066, 1204, 967, 1127]",False
+exploratory-0007,exploratory,edge,37,6,True,sympy_isprime,prime,0,0,,,,761,"[1813, 947, 874, 761, 737, 720, 690]",False
+exploratory-0087,exploratory,random_odd,2855102463,32,False,sympy_isprime,composite,0,0,,,,804,"[1993, 1147, 820, 760, 801, 687, 804]",False
+exploratory-0087,exploratory,random_odd,2855102463,32,False,miller_grh_conservative,composite,0,0,,3,,868,"[2417, 897, 875, 860, 868, 841, 825]",False
+exploratory-0087,exploratory,random_odd,2855102463,32,False,miller_grh_rational,composite,0,0,,3,,921,"[1273, 1029, 921, 971, 855, 792, 816]",False
+exploratory-0087,exploratory,random_odd,2855102463,32,False,fixed_base_screen,composite,0,0,,3,,991,"[1522, 991, 959, 995, 961, 974, 999]",False
+exploratory-0092,exploratory,random_odd,3085900853,32,False,miller_grh_conservative,composite,0,0,,7,,921,"[1700, 1077, 856, 972, 827, 921, 822]",False
+exploratory-0092,exploratory,random_odd,3085900853,32,False,sympy_isprime,composite,0,0,,,,818,"[1183, 918, 791, 735, 926, 818, 749]",False
+exploratory-0092,exploratory,random_odd,3085900853,32,False,miller_grh_rational,composite,0,0,,7,,914,"[1061, 970, 1007, 914, 826, 865, 893]",False
+exploratory-0092,exploratory,random_odd,3085900853,32,False,fixed_base_screen,composite,0,0,,7,,1083,"[1491, 1102, 1024, 1196, 1083, 994, 991]",False
+heldout-0240,heldout,prime,11396341052953558393,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,57596543,"[61135765, 58449576, 57022307, 57596543, 58877629, 57166783, 52618345]",False
+heldout-0240,heldout,prime,11396341052953558393,64,True,fixed_base_screen,probable_prime,7,0,,,,56922,"[67100, 61030, 60043, 56922, 51603, 48602, 49178]",False
+heldout-0240,heldout,prime,11396341052953558393,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,27131583,"[27594150, 28503154, 28571078, 27131583, 27130932, 26733526, 27117883]",False
+heldout-0240,heldout,prime,11396341052953558393,64,True,sympy_isprime,prime,0,0,,,,62278,"[86416, 59853, 84723, 65994, 61912, 60828, 62278]",False
+exploratory-0130,exploratory,semiprime,15415921581915833711,64,False,sympy_isprime,composite,0,0,,,,7764,"[14182, 9553, 8306, 7764, 7225, 7077, 6965]",False
+exploratory-0130,exploratory,semiprime,15415921581915833711,64,False,miller_grh_conservative,composite,1,8192,2,,,6690,"[11559, 7395, 6735, 6463, 6551, 6690, 6278]",False
+exploratory-0130,exploratory,semiprime,15415921581915833711,64,False,fixed_base_screen,composite,1,0,2,,,7486,"[8810, 7953, 6922, 6910, 7846, 7486, 6302]",False
+exploratory-0130,exploratory,semiprime,15415921581915833711,64,False,miller_grh_rational,composite,1,3951,2,,,6712,"[8505, 6802, 6842, 6664, 6712, 6435, 6348]",False
+heldout-0250,heldout,semiprime,8552727848411654279,63,False,miller_grh_rational,composite,1,3829,2,,,6157,"[10399, 7209, 6661, 6157, 6103, 6037, 6151]",False
+heldout-0250,heldout,semiprime,8552727848411654279,63,False,miller_grh_conservative,composite,1,7938,2,,,6346,"[8606, 6619, 6346, 7420, 6155, 6192, 6137]",False
+heldout-0250,heldout,semiprime,8552727848411654279,63,False,fixed_base_screen,composite,1,0,2,,,6374,"[11176, 7636, 6374, 8920, 6168, 6082, 6104]",False
+heldout-0250,heldout,semiprime,8552727848411654279,63,False,sympy_isprime,composite,0,0,,,,7000,"[9447, 8292, 7148, 7000, 6602, 6840, 6738]",False
+heldout-0188,heldout,random_odd,9481099,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,296970,"[301504, 297107, 293678, 292245, 314387, 296970, 296297]",False
+heldout-0188,heldout,random_odd,9481099,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,623127,"[612311, 625983, 600652, 639143, 619109, 623127, 637186]",False
+heldout-0188,heldout,random_odd,9481099,24,True,sympy_isprime,prime,0,0,,,,2942,"[6752, 3617, 3229, 2934, 2942, 2843, 2787]",False
+heldout-0188,heldout,random_odd,9481099,24,True,fixed_base_screen,probable_prime,7,0,,,,5455,"[6024, 5605, 5364, 4954, 5458, 5455, 5227]",False
+exploratory-0070,exploratory,prime,2329964639,32,True,sympy_isprime,prime,0,0,,,,5563,"[9053, 6598, 5563, 15121, 4908, 4902, 4574]",False
+exploratory-0070,exploratory,prime,2329964639,32,True,fixed_base_screen,probable_prime,7,0,,,,15804,"[19270, 16240, 15778, 15804, 15818, 14467, 15339]",False
+exploratory-0070,exploratory,prime,2329964639,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4363440,"[4433316, 4363440, 4348263, 4349336, 4400858, 4351542, 4382681]",False
+exploratory-0070,exploratory,prime,2329964639,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2116420,"[2141243, 2088071, 2089679, 2114833, 2148185, 2116420, 2140086]",False
+heldout-0152,heldout,semiprime,23701,15,False,sympy_isprime,composite,0,0,,,,1144,"[2344, 1566, 1199, 1137, 1144, 1123, 1096]",False
+heldout-0152,heldout,semiprime,23701,15,False,miller_grh_conservative,composite,1,450,2,,,1817,"[3923, 2241, 2008, 1749, 1593, 1817, 1660]",False
+heldout-0152,heldout,semiprime,23701,15,False,miller_grh_rational,composite,1,218,2,,,1712,"[2750, 1955, 1814, 1650, 1622, 1700, 1712]",False
+heldout-0152,heldout,semiprime,23701,15,False,fixed_base_screen,composite,1,0,2,,,1759,"[2521, 1915, 1852, 1661, 1632, 1759, 1708]",False
+heldout-0224,heldout,semiprime,109889503470457,47,False,fixed_base_screen,composite,1,0,2,,,4542,"[7536, 4837, 4542, 4439, 4477, 4498, 4550]",False
+heldout-0224,heldout,semiprime,109889503470457,47,False,miller_grh_rational,composite,1,2131,2,,,4526,"[6133, 5141, 4565, 4383, 4444, 4526, 4444]",False
+heldout-0224,heldout,semiprime,109889503470457,47,False,miller_grh_conservative,composite,1,4418,2,,,4449,"[5041, 6012, 4449, 4432, 4305, 4384, 4488]",False
+heldout-0224,heldout,semiprime,109889503470457,47,False,sympy_isprime,composite,0,0,,,,5026,"[8106, 6089, 5306, 5026, 5012, 4961, 4978]",False
+exploratory-0036,exploratory,semiprime,29987,15,False,sympy_isprime,composite,0,0,,,,1163,"[2198, 2078, 1149, 1155, 1163, 1065, 1175]",False
+exploratory-0036,exploratory,semiprime,29987,15,False,fixed_base_screen,composite,1,0,2,,,1709,"[3055, 1910, 1709, 1667, 1666, 1719, 1682]",False
+exploratory-0036,exploratory,semiprime,29987,15,False,miller_grh_rational,composite,1,218,2,,,1641,"[2497, 2044, 1707, 1618, 1641, 1568, 1585]",False
+exploratory-0036,exploratory,semiprime,29987,15,False,miller_grh_conservative,composite,1,450,2,,,1702,"[2103, 1794, 1607, 1630, 1800, 1659, 1702]",False
+exploratory-0025,exploratory,prime,58337,16,True,fixed_base_screen,probable_prime,7,0,,,,4659,"[7116, 4972, 4895, 4624, 4617, 4659, 4562]",False
+exploratory-0025,exploratory,prime,58337,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,229763,"[244141, 230473, 228198, 229763, 231633, 229605, 229690]",False
+exploratory-0025,exploratory,prime,58337,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,109726,"[110943, 110324, 109726, 110602, 109364, 108201, 108375]",False
+exploratory-0025,exploratory,prime,58337,16,True,sympy_isprime,prime,0,0,,,,1210,"[1748, 1435, 1210, 1148, 1191, 1253, 1162]",False
+exploratory-0056,exploratory,semiprime,9258283,24,False,miller_grh_rational,composite,1,556,2,,,2014,"[3807, 2324, 1965, 2089, 2014, 1972, 1922]",False
+exploratory-0056,exploratory,semiprime,9258283,24,False,miller_grh_conservative,composite,1,1152,2,,,1950,"[2376, 1944, 1951, 1989, 1950, 1919, 1944]",False
+exploratory-0056,exploratory,semiprime,9258283,24,False,sympy_isprime,composite,0,0,,,,2911,"[5717, 5114, 3154, 2901, 2911, 2807, 2652]",False
+exploratory-0056,exploratory,semiprime,9258283,24,False,fixed_base_screen,composite,1,0,2,,,1939,"[2747, 2202, 1978, 1939, 1933, 1897, 1915]",False
+exploratory-0013,exploratory,pseudoprime,2047,11,False,miller_grh_conservative,composite,0,0,,23,,918,"[2037, 946, 881, 883, 918, 929, 873]",False
+exploratory-0013,exploratory,pseudoprime,2047,11,False,sympy_isprime,composite,0,0,,,,830,"[1196, 979, 830, 833, 736, 673, 713]",False
+exploratory-0013,exploratory,pseudoprime,2047,11,False,fixed_base_screen,composite,0,0,,23,,1025,"[1448, 1066, 1024, 1038, 1025, 1011, 1001]",False
+exploratory-0013,exploratory,pseudoprime,2047,11,False,miller_grh_rational,composite,0,0,,23,,887,"[1083, 1061, 889, 878, 887, 849, 810]",False
+heldout-0143,heldout,prime,51257,16,True,sympy_isprime,prime,0,0,,,,1208,"[2025, 1536, 1345, 1123, 1132, 1208, 1189]",False
+heldout-0143,heldout,prime,51257,16,True,fixed_base_screen,probable_prime,7,0,,,,4343,"[6043, 4461, 4351, 4169, 4132, 4209, 4343]",False
+heldout-0143,heldout,prime,51257,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,91093,"[98452, 94363, 90981, 91739, 90443, 91093, 90878]",False
+heldout-0143,heldout,prime,51257,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,192109,"[198987, 198725, 191295, 191727, 192109, 192892, 189735]",False
+heldout-0230,heldout,random_odd,148217123167181,48,False,miller_grh_conservative,composite,1,4608,2,,,4942,"[7986, 5174, 4841, 4942, 4850, 5770, 4732]",False
+heldout-0230,heldout,random_odd,148217123167181,48,False,fixed_base_screen,composite,1,0,2,,,4825,"[6065, 5376, 4742, 4840, 4825, 4816, 4625]",False
+heldout-0230,heldout,random_odd,148217123167181,48,False,miller_grh_rational,composite,1,2223,2,,,4781,"[5381, 5071, 5045, 4781, 4678, 4624, 4574]",False
+heldout-0230,heldout,random_odd,148217123167181,48,False,sympy_isprime,composite,0,0,,,,5763,"[14765, 6602, 5973, 5763, 5464, 5457, 5316]",False
+exploratory-0106,exploratory,semiprime,138329843162947,47,False,miller_grh_rational,composite,1,2131,2,,,4603,"[6739, 4768, 4603, 4432, 4395, 4612, 4590]",False
+exploratory-0106,exploratory,semiprime,138329843162947,47,False,sympy_isprime,composite,0,0,,,,5337,"[7508, 6344, 5450, 5337, 5232, 5080, 5104]",False
+exploratory-0106,exploratory,semiprime,138329843162947,47,False,miller_grh_conservative,composite,1,4418,2,,,4583,"[5682, 4517, 4608, 4583, 4660, 4491, 4364]",False
+exploratory-0106,exploratory,semiprime,138329843162947,47,False,fixed_base_screen,composite,1,0,2,,,4626,"[5255, 4760, 4576, 4626, 4545, 4644, 4529]",False
+heldout-0192,heldout,prime,4072031651,32,True,fixed_base_screen,probable_prime,7,0,,,,17633,"[19864, 17633, 17219, 17687, 16219, 18032, 17347]",False
+heldout-0192,heldout,prime,4072031651,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4707002,"[4550534, 4707002, 4665303, 4567234, 4715821, 4826192, 4987145]",False
+heldout-0192,heldout,prime,4072031651,32,True,sympy_isprime,prime,0,0,,,,5706,"[7529, 5757, 5706, 5351, 6107, 5570, 5278]",False
+heldout-0192,heldout,prime,4072031651,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2203596,"[2203596, 2189572, 2291327, 2202577, 2185075, 2374995, 2345776]",False
+exploratory-0133,exploratory,random_odd,10647341278221987221,64,False,fixed_base_screen,composite,1,0,2,,,6320,"[12860, 7175, 6366, 6320, 6197, 6162, 6154]",False
+exploratory-0133,exploratory,random_odd,10647341278221987221,64,False,miller_grh_rational,composite,1,3951,2,,,6428,"[9131, 6805, 6428, 6346, 7324, 6110, 6084]",False
+exploratory-0133,exploratory,random_odd,10647341278221987221,64,False,miller_grh_conservative,composite,1,8192,2,,,6293,"[7147, 6571, 6293, 6262, 6368, 6021, 5954]",False
+exploratory-0133,exploratory,random_odd,10647341278221987221,64,False,sympy_isprime,composite,0,0,,,,7166,"[10401, 10308, 7434, 7166, 6696, 6714, 6565]",False
+heldout-0252,heldout,semiprime,15755774098690622441,64,False,sympy_isprime,composite,0,0,,,,7503,"[11079, 8915, 7689, 7503, 7342, 7013, 7340]",False
+heldout-0252,heldout,semiprime,15755774098690622441,64,False,miller_grh_conservative,composite,1,8192,2,,,6679,"[9634, 6492, 6679, 6705, 6543, 6479, 6906]",False
+heldout-0252,heldout,semiprime,15755774098690622441,64,False,miller_grh_rational,composite,1,3951,2,,,6460,"[7441, 6817, 6418, 6460, 6230, 6456, 6472]",False
+heldout-0252,heldout,semiprime,15755774098690622441,64,False,fixed_base_screen,composite,1,0,2,,,6579,"[7332, 7037, 6720, 6579, 6312, 6350, 6435]",False
+heldout-0165,heldout,prime,10262009,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,759399,"[810035, 765200, 759399, 747989, 761545, 743779, 755649]",False
+heldout-0165,heldout,prime,10262009,24,True,sympy_isprime,prime,0,0,,,,3435,"[6270, 4441, 3733, 3435, 3168, 3179, 3251]",False
+heldout-0165,heldout,prime,10262009,24,True,fixed_base_screen,probable_prime,7,0,,,,6222,"[7641, 6533, 6147, 6111, 5744, 6222, 6246]",False
+heldout-0165,heldout,prime,10262009,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,366672,"[379803, 367450, 362759, 369872, 366672, 360411, 356708]",False
+exploratory-0001,exploratory,edge,-1,1,False,fixed_base_screen,not_prime,0,0,,,,857,"[2224, 972, 863, 746, 857, 798, 694]",False
+exploratory-0001,exploratory,edge,-1,1,False,miller_grh_rational,not_prime,0,0,,,,621,"[1522, 688, 621, 598, 590, 620, 643]",False
+exploratory-0001,exploratory,edge,-1,1,False,miller_grh_conservative,not_prime,0,0,,,,657,"[856, 789, 596, 644, 608, 733, 657]",False
+exploratory-0001,exploratory,edge,-1,1,False,sympy_isprime,not_prime,0,0,,,,642,"[1147, 708, 686, 619, 642, 630, 619]",False
+exploratory-0135,exploratory,random_odd,10636538187729455855,64,False,miller_grh_rational,composite,0,0,,5,,891,"[2107, 928, 880, 964, 832, 868, 891]",False
+exploratory-0135,exploratory,random_odd,10636538187729455855,64,False,fixed_base_screen,composite,0,0,,5,,1052,"[1573, 1177, 1052, 1175, 1047, 932, 930]",False
+exploratory-0135,exploratory,random_odd,10636538187729455855,64,False,sympy_isprime,composite,0,0,,,,736,"[1192, 833, 718, 814, 736, 726, 713]",False
+exploratory-0135,exploratory,random_odd,10636538187729455855,64,False,miller_grh_conservative,composite,0,0,,5,,811,"[1138, 937, 785, 860, 811, 805, 809]",False
+heldout-0251,heldout,semiprime,12360442418984682151,64,False,sympy_isprime,composite,0,0,,,,6955,"[12211, 8100, 6955, 7251, 6617, 6583, 6464]",False
+heldout-0251,heldout,semiprime,12360442418984682151,64,False,miller_grh_rational,composite,1,3951,2,,,6056,"[8320, 6365, 6144, 5874, 5805, 6056, 5836]",False
+heldout-0251,heldout,semiprime,12360442418984682151,64,False,fixed_base_screen,composite,1,0,2,,,6224,"[6911, 6544, 6224, 7265, 6039, 6091, 5849]",False
+heldout-0251,heldout,semiprime,12360442418984682151,64,False,miller_grh_conservative,composite,1,8192,2,,,5985,"[6611, 6166, 6178, 5807, 5985, 5938, 5822]",False
+heldout-0212,heldout,random_odd,3095542601,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4602633,"[4547712, 4608485, 4607806, 4615306, 4566781, 4602633, 4508663]",False
+heldout-0212,heldout,random_odd,3095542601,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2188221,"[2188221, 2232635, 2223238, 2197865, 2187522, 2162589, 2178203]",False
+heldout-0212,heldout,random_odd,3095542601,32,True,sympy_isprime,prime,0,0,,,,6399,"[7798, 7479, 6257, 6666, 6399, 5099, 5683]",False
+heldout-0212,heldout,random_odd,3095542601,32,True,fixed_base_screen,probable_prime,7,0,,,,17731,"[20580, 20064, 18305, 17731, 15327, 16663, 16628]",False
+exploratory-0032,exploratory,semiprime,30551,15,False,fixed_base_screen,composite,1,0,2,,,1805,"[4146, 2150, 1805, 1724, 1735, 1800, 1854]",False
+exploratory-0032,exploratory,semiprime,30551,15,False,miller_grh_rational,composite,1,218,2,,,1841,"[3345, 2332, 1863, 1674, 1841, 1693, 1767]",False
+exploratory-0032,exploratory,semiprime,30551,15,False,sympy_isprime,composite,0,0,,,,1311,"[2131, 1526, 1229, 1258, 1300, 1384, 1311]",False
+exploratory-0032,exploratory,semiprime,30551,15,False,miller_grh_conservative,composite,1,450,2,,,1800,"[2374, 1923, 1800, 1715, 1714, 1809, 1790]",False
+exploratory-0033,exploratory,semiprime,37001,16,False,miller_grh_conservative,composite,1,512,2,,,1833,"[3621, 1902, 1833, 1761, 1842, 1800, 1811]",False
+exploratory-0033,exploratory,semiprime,37001,16,False,miller_grh_rational,composite,1,247,2,,,1828,"[3601, 2056, 1828, 1804, 1811, 1843, 1795]",False
+exploratory-0033,exploratory,semiprime,37001,16,False,sympy_isprime,composite,0,0,,,,1223,"[1801, 1437, 1223, 1190, 1263, 1208, 1202]",False
+exploratory-0033,exploratory,semiprime,37001,16,False,fixed_base_screen,composite,1,0,2,,,1820,"[2378, 1858, 1857, 1820, 1809, 1789, 1793]",False
+exploratory-0078,exploratory,semiprime,3661144199,32,False,sympy_isprime,composite,0,0,,,,5032,"[9549, 6635, 5341, 4604, 4501, 5032, 4405]",False
+exploratory-0078,exploratory,semiprime,3661144199,32,False,fixed_base_screen,composite,1,0,2,,,3515,"[6733, 3705, 3553, 3369, 3256, 3515, 3316]",False
+exploratory-0078,exploratory,semiprime,3661144199,32,False,miller_grh_rational,composite,1,988,2,,,3470,"[4533, 3489, 3281, 3446, 3470, 3184, 3622]",False
+exploratory-0078,exploratory,semiprime,3661144199,32,False,miller_grh_conservative,composite,1,2048,2,,,3339,"[4115, 3566, 3227, 3176, 3813, 3283, 3339]",False
+exploratory-0086,exploratory,random_odd,3536306553,32,False,fixed_base_screen,composite,0,0,,3,,983,"[1847, 1003, 1006, 924, 947, 934, 983]",False
+exploratory-0086,exploratory,random_odd,3536306553,32,False,miller_grh_rational,composite,0,0,,3,,822,"[1382, 847, 749, 776, 815, 845, 822]",False
+exploratory-0086,exploratory,random_odd,3536306553,32,False,miller_grh_conservative,composite,0,0,,3,,814,"[1069, 994, 761, 755, 814, 815, 812]",False
+exploratory-0086,exploratory,random_odd,3536306553,32,False,sympy_isprime,composite,0,0,,,,704,"[1110, 790, 661, 704, 775, 648, 637]",False
+exploratory-0125,exploratory,semiprime,16171433668299119317,64,False,sympy_isprime,composite,0,0,,,,7250,"[12462, 8804, 7527, 7250, 6891, 7084, 6946]",False
+exploratory-0125,exploratory,semiprime,16171433668299119317,64,False,miller_grh_conservative,composite,1,8192,2,,,6508,"[9155, 6865, 6494, 6508, 6803, 6423, 6335]",False
+exploratory-0125,exploratory,semiprime,16171433668299119317,64,False,fixed_base_screen,composite,1,0,2,,,6557,"[7934, 6998, 6557, 6519, 6494, 6623, 6383]",False
+exploratory-0125,exploratory,semiprime,16171433668299119317,64,False,miller_grh_rational,composite,1,3951,2,,,6634,"[7115, 7011, 8660, 6634, 6566, 6409, 6544]",False
+exploratory-0107,exploratory,semiprime,212092741022497,48,False,sympy_isprime,composite,0,0,,,,5971,"[9507, 7337, 5971, 5491, 5515, 6086, 5575]",False
+exploratory-0107,exploratory,semiprime,212092741022497,48,False,fixed_base_screen,composite,1,0,2,,,5091,"[7965, 5473, 5074, 5091, 4968, 6945, 4985]",False
+exploratory-0107,exploratory,semiprime,212092741022497,48,False,miller_grh_conservative,composite,1,4608,2,,,5320,"[6525, 5486, 5089, 5055, 5584, 5320, 4874]",False
+exploratory-0107,exploratory,semiprime,212092741022497,48,False,miller_grh_rational,composite,1,2223,2,,,5213,"[5750, 6391, 5038, 4988, 5518, 5213, 4840]",False
+heldout-0155,heldout,semiprime,44719,16,False,miller_grh_conservative,composite,1,512,2,,,1855,"[3594, 2076, 1869, 1780, 1855, 1808, 1775]",False
+heldout-0155,heldout,semiprime,44719,16,False,sympy_isprime,composite,0,0,,,,1377,"[2085, 1613, 1377, 1378, 1300, 1257, 1250]",False
+heldout-0155,heldout,semiprime,44719,16,False,miller_grh_rational,composite,1,247,2,,,1868,"[3033, 2264, 1907, 1843, 1868, 1778, 1769]",False
+heldout-0155,heldout,semiprime,44719,16,False,fixed_base_screen,composite,1,0,2,,,1937,"[2453, 2076, 1954, 1857, 1937, 1852, 1850]",False
+exploratory-0097,exploratory,prime,147444005470589,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,15547010,"[15993172, 15758555, 15693082, 15453214, 15319146, 14999248, 15547010]",False
+exploratory-0097,exploratory,prime,147444005470589,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,7524648,"[7536838, 7589112, 7617677, 7524648, 7226629, 7236703, 7424161]",False
+exploratory-0097,exploratory,prime,147444005470589,48,True,sympy_isprime,prime,0,0,,,,23419,"[26711, 23879, 24071, 23419, 22786, 22714, 21407]",False
+exploratory-0097,exploratory,prime,147444005470589,48,True,fixed_base_screen,probable_prime,7,0,,,,25931,"[25985, 25931, 25971, 25059, 26216, 24552, 25639]",False
+heldout-0181,heldout,random_odd,13605797,24,False,sympy_isprime,composite,0,0,,,,902,"[1568, 1114, 908, 895, 864, 902, 797]",False
+heldout-0181,heldout,random_odd,13605797,24,False,fixed_base_screen,composite,0,0,,17,,1133,"[1924, 1208, 1035, 1106, 1133, 1133, 1050]",False
+heldout-0181,heldout,random_odd,13605797,24,False,miller_grh_rational,composite,0,0,,17,,960,"[1514, 995, 960, 930, 969, 857, 870]",False
+heldout-0181,heldout,random_odd,13605797,24,False,miller_grh_conservative,composite,0,0,,17,,947,"[1052, 970, 959, 909, 920, 942, 947]",False
+heldout-0161,heldout,random_odd,34405,16,False,sympy_isprime,composite,0,0,,,,732,"[1250, 777, 715, 769, 732, 678, 715]",False
+heldout-0161,heldout,random_odd,34405,16,False,miller_grh_rational,composite,0,0,,5,,846,"[1304, 928, 829, 846, 831, 804, 884]",False
+heldout-0161,heldout,random_odd,34405,16,False,fixed_base_screen,composite,0,0,,5,,1000,"[1237, 1058, 957, 1072, 1000, 942, 920]",False
+heldout-0161,heldout,random_odd,34405,16,False,miller_grh_conservative,composite,0,0,,5,,822,"[915, 779, 929, 798, 822, 875, 803]",False
+heldout-0190,heldout,prime,2669987401,32,True,fixed_base_screen,probable_prime,7,0,,,,16854,"[22086, 17053, 16854, 16670, 16927, 16846, 16182]",False
+heldout-0190,heldout,prime,2669987401,32,True,sympy_isprime,prime,0,0,,,,5393,"[20448, 6357, 5238, 5037, 5394, 5168, 5393]",False
+heldout-0190,heldout,prime,2669987401,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2159950,"[2166146, 2159950, 2171361, 2180930, 2143035, 2121957, 2105408]",False
+heldout-0190,heldout,prime,2669987401,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4502715,"[4502715, 4548506, 4573553, 4481883, 4511868, 4468204, 4482685]",False
+exploratory-0114,exploratory,random_odd,278044693057685,48,False,miller_grh_rational,composite,0,0,,5,,869,"[1831, 905, 869, 2052, 772, 827, 820]",False
+exploratory-0114,exploratory,random_odd,278044693057685,48,False,miller_grh_conservative,composite,0,0,,5,,841,"[1216, 994, 841, 810, 813, 913, 834]",False
+exploratory-0114,exploratory,random_odd,278044693057685,48,False,sympy_isprime,composite,0,0,,,,749,"[1285, 795, 752, 701, 678, 749, 706]",False
+exploratory-0114,exploratory,random_odd,278044693057685,48,False,fixed_base_screen,composite,0,0,,5,,986,"[1343, 1105, 986, 940, 965, 991, 925]",False
+exploratory-0026,exploratory,prime,35897,16,True,fixed_base_screen,probable_prime,7,0,,,,4010,"[6550, 4082, 3956, 4051, 3952, 4010, 3952]",False
+exploratory-0026,exploratory,prime,35897,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,84732,"[92989, 84732, 85705, 83533, 85694, 83290, 80746]",False
+exploratory-0026,exploratory,prime,35897,16,True,sympy_isprime,prime,0,0,,,,1250,"[1976, 1573, 1181, 1313, 1244, 1250, 1172]",False
+exploratory-0026,exploratory,prime,35897,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,174174,"[182924, 174174, 175371, 172017, 178939, 169686, 167832]",False
+heldout-0205,heldout,random_odd,2156068925,32,False,sympy_isprime,composite,0,0,,,,700,"[1263, 880, 743, 656, 671, 700, 700]",False
+heldout-0205,heldout,random_odd,2156068925,32,False,miller_grh_rational,composite,0,0,,5,,832,"[1561, 783, 773, 832, 787, 903, 856]",False
+heldout-0205,heldout,random_odd,2156068925,32,False,miller_grh_conservative,composite,0,0,,5,,786,"[977, 1013, 769, 786, 760, 766, 790]",False
+heldout-0205,heldout,random_odd,2156068925,32,False,fixed_base_screen,composite,0,0,,5,,978,"[1147, 978, 995, 912, 936, 981, 978]",False
+exploratory-0042,exploratory,random_odd,59717,16,False,miller_grh_rational,composite,0,0,,7,,822,"[1635, 814, 790, 822, 777, 825, 875]",False
+exploratory-0042,exploratory,random_odd,59717,16,False,sympy_isprime,composite,0,0,,,,694,"[1097, 809, 694, 681, 654, 661, 735]",False
+exploratory-0042,exploratory,random_odd,59717,16,False,fixed_base_screen,composite,0,0,,7,,990,"[1309, 990, 988, 991, 983, 981, 992]",False
+exploratory-0042,exploratory,random_odd,59717,16,False,miller_grh_conservative,composite,0,0,,7,,844,"[881, 889, 866, 791, 781, 817, 844]",False
+exploratory-0054,exploratory,semiprime,7162369,23,False,sympy_isprime,composite,0,0,,,,3961,"[12019, 7878, 3961, 3426, 3241, 3887, 5153]",False
+exploratory-0054,exploratory,semiprime,7162369,23,False,miller_grh_rational,composite,1,511,2,,,2494,"[4492, 2686, 2317, 2321, 2392, 2630, 2494]",False
+exploratory-0054,exploratory,semiprime,7162369,23,False,miller_grh_conservative,composite,1,1058,2,,,2582,"[3052, 2586, 2582, 2465, 2701, 2342, 2488]",False
+exploratory-0054,exploratory,semiprime,7162369,23,False,fixed_base_screen,composite,1,0,2,,,2553,"[3412, 2775, 2553, 2593, 2460, 2515, 2356]",False
+exploratory-0063,exploratory,random_odd,12884657,24,False,miller_grh_rational,composite,0,0,,17,,980,"[1842, 1030, 896, 980, 991, 893, 964]",False
+exploratory-0063,exploratory,random_odd,12884657,24,False,fixed_base_screen,composite,0,0,,17,,1152,"[1493, 1152, 1241, 1082, 1167, 1099, 1083]",False
+exploratory-0063,exploratory,random_odd,12884657,24,False,miller_grh_conservative,composite,0,0,,17,,945,"[1042, 1006, 858, 881, 925, 945, 950]",False
+exploratory-0063,exploratory,random_odd,12884657,24,False,sympy_isprime,composite,0,0,,,,795,"[1087, 849, 794, 746, 753, 795, 803]",False
+heldout-0159,heldout,random_odd,56255,16,False,miller_grh_conservative,composite,0,0,,5,,838,"[1337, 817, 747, 896, 838, 886, 802]",False
+heldout-0159,heldout,random_odd,56255,16,False,miller_grh_rational,composite,0,0,,5,,823,"[1065, 960, 803, 918, 823, 808, 803]",False
+heldout-0159,heldout,random_odd,56255,16,False,fixed_base_screen,composite,0,0,,5,,1017,"[1129, 1017, 1108, 976, 952, 918, 1039]",False
+heldout-0159,heldout,random_odd,56255,16,False,sympy_isprime,composite,0,0,,,,787,"[1001, 787, 823, 712, 1863, 702, 700]",False
+exploratory-0052,exploratory,prime,16388059,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,700363,"[737399, 719365, 696574, 700363, 699568, 686380, 732480]",False
+exploratory-0052,exploratory,prime,16388059,24,True,fixed_base_screen,probable_prime,7,0,,,,5870,"[6311, 5930, 5740, 5963, 5579, 5870, 5688]",False
+exploratory-0052,exploratory,prime,16388059,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,347243,"[360546, 342076, 336668, 347243, 348214, 337041, 361055]",False
+exploratory-0052,exploratory,prime,16388059,24,True,sympy_isprime,prime,0,0,,,,3200,"[5397, 3754, 3230, 2941, 2920, 3169, 3200]",False
+exploratory-0069,exploratory,prime,2640154441,32,True,sympy_isprime,prime,0,0,,,,6477,"[8456, 7475, 6133, 6477, 6882, 5612, 5407]",False
+exploratory-0069,exploratory,prime,2640154441,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4777297,"[4628556, 4695119, 5019636, 4797563, 4845596, 4777297, 4762348]",False
+exploratory-0069,exploratory,prime,2640154441,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2277189,"[2347136, 2205478, 2263331, 2278866, 2276546, 2277189, 2291316]",False
+exploratory-0069,exploratory,prime,2640154441,32,True,fixed_base_screen,probable_prime,7,0,,,,17924,"[17924, 18858, 19556, 17300, 18043, 17661, 17200]",False
+heldout-0166,heldout,prime,10453081,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,332084,"[342689, 366826, 319767, 332351, 328964, 319446, 332084]",False
+heldout-0166,heldout,prime,10453081,24,True,fixed_base_screen,probable_prime,7,0,,,,5781,"[6707, 6050, 5781, 5741, 5828, 5383, 5471]",False
+heldout-0166,heldout,prime,10453081,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,686797,"[682842, 769466, 763355, 768613, 686797, 680057, 642824]",False
+heldout-0166,heldout,prime,10453081,24,True,sympy_isprime,prime,0,0,,,,3236,"[5477, 3602, 3329, 3040, 2812, 3006, 3236]",False
+exploratory-0024,exploratory,prime,61781,16,True,sympy_isprime,prime,0,0,,,,1394,"[2358, 1676, 1394, 1340, 1599, 1367, 1352]",False
+exploratory-0024,exploratory,prime,61781,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,217746,"[226929, 213267, 211507, 217746, 217033, 220221, 221159]",False
+exploratory-0024,exploratory,prime,61781,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,102268,"[108606, 102268, 102603, 102379, 100590, 99265, 101470]",False
+exploratory-0024,exploratory,prime,61781,16,True,fixed_base_screen,probable_prime,7,0,,,,4693,"[5282, 4693, 4441, 4417, 4654, 4995, 4787]",False
+exploratory-0113,exploratory,random_odd,176943069813277,48,False,sympy_isprime,composite,0,0,,,,5756,"[9947, 6724, 5797, 5422, 5212, 5756, 5325]",False
+exploratory-0113,exploratory,random_odd,176943069813277,48,False,miller_grh_rational,composite,1,2223,2,,,4815,"[7438, 4895, 4815, 4810, 4568, 4921, 4746]",False
+exploratory-0113,exploratory,random_odd,176943069813277,48,False,miller_grh_conservative,composite,1,4608,2,,,4786,"[5387, 4883, 4786, 4628, 5007, 4751, 4639]",False
+exploratory-0113,exploratory,random_odd,176943069813277,48,False,fixed_base_screen,composite,1,0,2,,,4793,"[5709, 5002, 4877, 4583, 4793, 4765, 4721]",False
+heldout-0247,heldout,semiprime,10814659901371812589,64,False,sympy_isprime,composite,0,0,,,,7160,"[12620, 8037, 7160, 7244, 6871, 6730, 6766]",False
+heldout-0247,heldout,semiprime,10814659901371812589,64,False,miller_grh_conservative,composite,1,8192,2,,,6172,"[9017, 6432, 6104, 6172, 6138, 6282, 6051]",False
+heldout-0247,heldout,semiprime,10814659901371812589,64,False,miller_grh_rational,composite,1,3951,2,,,6232,"[6841, 6237, 6161, 6225, 6232, 6330, 6007]",False
+heldout-0247,heldout,semiprime,10814659901371812589,64,False,fixed_base_screen,composite,1,0,2,,,6223,"[6731, 6372, 6115, 6416, 6223, 6101, 6136]",False
+exploratory-0038,exploratory,random_odd,56377,16,True,fixed_base_screen,probable_prime,7,0,,,,4781,"[7134, 4809, 4517, 4587, 4688, 4786, 4781]",False
+exploratory-0038,exploratory,random_odd,56377,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,215532,"[221478, 219320, 215532, 213718, 217611, 209443, 208481]",False
+exploratory-0038,exploratory,random_odd,56377,16,True,sympy_isprime,prime,0,0,,,,1367,"[2087, 1549, 1298, 1364, 1288, 1523, 1367]",False
+exploratory-0038,exploratory,random_odd,56377,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,103735,"[103115, 105760, 105449, 103735, 98557, 103878, 99573]",False
+exploratory-0093,exploratory,prime,216489449847961,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,7159231,"[7061349, 6933113, 7201932, 7206314, 7159231, 7130264, 7274842]",False
+exploratory-0093,exploratory,prime,216489449847961,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,14898593,"[14512168, 14726812, 14965169, 14898593, 14993587, 14878624, 14908538]",False
+exploratory-0093,exploratory,prime,216489449847961,48,True,fixed_base_screen,probable_prime,7,0,,,,24452,"[24299, 26558, 27442, 25235, 24452, 24111, 24047]",False
+exploratory-0093,exploratory,prime,216489449847961,48,True,sympy_isprime,prime,0,0,,,,23028,"[24462, 23466, 21711, 22655, 23028, 21638, 24032]",False
+exploratory-0132,exploratory,semiprime,14381382436032439381,64,False,sympy_isprime,composite,0,0,,,,7273,"[12221, 8413, 7749, 7129, 7273, 6943, 7106]",False
+exploratory-0132,exploratory,semiprime,14381382436032439381,64,False,miller_grh_rational,composite,1,3951,2,,,6668,"[9489, 6668, 6680, 6437, 6471, 6676, 6593]",False
+exploratory-0132,exploratory,semiprime,14381382436032439381,64,False,miller_grh_conservative,composite,1,8192,2,,,6408,"[7287, 6650, 6410, 6349, 6289, 6408, 6406]",False
+exploratory-0132,exploratory,semiprime,14381382436032439381,64,False,fixed_base_screen,composite,1,0,2,,,6486,"[7303, 6766, 6486, 6367, 6313, 6518, 6417]",False
+exploratory-0043,exploratory,random_odd,60251,16,True,fixed_base_screen,probable_prime,7,0,,,,4739,"[6588, 4904, 4519, 4664, 4461, 4739, 4793]",False
+exploratory-0043,exploratory,random_odd,60251,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,219332,"[222802, 219332, 212507, 213811, 219187, 220432, 219591]",False
+exploratory-0043,exploratory,random_odd,60251,16,True,sympy_isprime,prime,0,0,,,,1499,"[2053, 1512, 1654, 1452, 1499, 1377, 1492]",False
+exploratory-0043,exploratory,random_odd,60251,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,104291,"[106853, 104322, 101138, 101336, 100565, 106283, 104291]",False
+exploratory-0115,exploratory,random_odd,151787083649375,48,False,fixed_base_screen,composite,0,0,,5,,1045,"[2182, 1163, 1024, 1045, 1089, 988, 992]",False
+exploratory-0115,exploratory,random_odd,151787083649375,48,False,miller_grh_conservative,composite,0,0,,5,,917,"[1504, 932, 1005, 837, 917, 866, 893]",False
+exploratory-0115,exploratory,random_odd,151787083649375,48,False,sympy_isprime,composite,0,0,,,,760,"[1138, 832, 787, 709, 743, 732, 760]",False
+exploratory-0115,exploratory,random_odd,151787083649375,48,False,miller_grh_rational,composite,0,0,,5,,900,"[1079, 1020, 871, 924, 900, 807, 855]",False
+exploratory-0035,exploratory,semiprime,40723,16,False,sympy_isprime,composite,0,0,,,,1358,"[2106, 1615, 1360, 1354, 1285, 1279, 1358]",False
+exploratory-0035,exploratory,semiprime,40723,16,False,miller_grh_conservative,composite,1,512,2,,,1840,"[3427, 2016, 1840, 1814, 1771, 1853, 1706]",False
+exploratory-0035,exploratory,semiprime,40723,16,False,miller_grh_rational,composite,1,247,2,,,1866,"[2671, 2111, 1866, 1837, 1829, 1955, 1814]",False
+exploratory-0035,exploratory,semiprime,40723,16,False,fixed_base_screen,composite,1,0,2,,,1896,"[2315, 2088, 1914, 1815, 1896, 1884, 1808]",False
+heldout-0228,heldout,semiprime,122261648444219,47,False,sympy_isprime,composite,0,0,,,,5130,"[8242, 6359, 5478, 5125, 5024, 5130, 4981]",False
+heldout-0228,heldout,semiprime,122261648444219,47,False,fixed_base_screen,composite,1,0,2,,,4464,"[5908, 4558, 4335, 4415, 4421, 4984, 4464]",False
+heldout-0228,heldout,semiprime,122261648444219,47,False,miller_grh_conservative,composite,1,4418,2,,,4651,"[5221, 4651, 4293, 4420, 4400, 5369, 4685]",False
+heldout-0228,heldout,semiprime,122261648444219,47,False,miller_grh_rational,composite,1,2131,2,,,4560,"[4703, 4538, 6152, 4365, 4483, 4560, 4768]",False
+exploratory-0053,exploratory,semiprime,8377283,23,False,sympy_isprime,composite,0,0,,,,3072,"[7124, 4857, 3298, 3062, 3053, 3072, 2980]",False
+exploratory-0053,exploratory,semiprime,8377283,23,False,miller_grh_rational,composite,1,511,2,,,2232,"[3950, 2476, 2374, 2125, 2232, 2078, 2138]",False
+exploratory-0053,exploratory,semiprime,8377283,23,False,miller_grh_conservative,composite,1,1058,2,,,2166,"[2735, 2191, 2091, 2001, 2166, 2380, 2074]",False
+exploratory-0053,exploratory,semiprime,8377283,23,False,fixed_base_screen,composite,1,0,2,,,2266,"[2535, 2266, 2319, 2152, 2104, 2316, 2019]",False
+exploratory-0112,exploratory,random_odd,257261081095035,48,False,sympy_isprime,composite,0,0,,,,748,"[1298, 984, 742, 827, 698, 748, 730]",False
+exploratory-0112,exploratory,random_odd,257261081095035,48,False,fixed_base_screen,composite,0,0,,3,,992,"[1696, 1115, 1087, 992, 977, 954, 968]",False
+exploratory-0112,exploratory,random_odd,257261081095035,48,False,miller_grh_rational,composite,0,0,,3,,892,"[1252, 971, 892, 828, 839, 1007, 794]",False
+exploratory-0112,exploratory,random_odd,257261081095035,48,False,miller_grh_conservative,composite,0,0,,3,,815,"[915, 829, 806, 827, 809, 803, 815]",False
+heldout-0215,heldout,prime,174673626809233,48,True,sympy_isprime,prime,0,0,,,,25493,"[29744, 26634, 25636, 25493, 24352, 24476, 24843]",False
+heldout-0215,heldout,prime,174673626809233,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,16558491,"[17075419, 16857701, 16515852, 16858452, 16545827, 16558491, 16344450]",False
+heldout-0215,heldout,prime,174673626809233,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,8071335,"[8148826, 7957533, 8071335, 8085030, 7919302, 7990645, 8301117]",False
+heldout-0215,heldout,prime,174673626809233,48,True,fixed_base_screen,probable_prime,7,0,,,,26905,"[27862, 26847, 25953, 28655, 26581, 26905, 27379]",False
+heldout-0019,heldout,pseudoprime,341550071728321,49,False,fixed_base_screen,probable_prime,7,0,,,,21979,"[26888, 21853, 21823, 21979, 21865, 22085, 22093]",True
+heldout-0019,heldout,pseudoprime,341550071728321,49,False,sympy_isprime,composite,0,0,,,,9390,"[12024, 10148, 9115, 8978, 9390, 9386, 9461]",False
+heldout-0019,heldout,pseudoprime,341550071728321,49,False,miller_grh_conservative,composite,22,4802,23,,,65226,"[69178, 65152, 65226, 64955, 65149, 65252, 67597]",False
+heldout-0019,heldout,pseudoprime,341550071728321,49,False,miller_grh_rational,composite,22,2316,23,,,65479,"[67738, 65479, 65598, 65088, 65270, 65091, 67095]",False
+heldout-0237,heldout,prime,18205416996049938569,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,45583295,"[45583295, 45574158, 45069694, 46443124, 46634091, 44919321, 46003275]",False
+heldout-0237,heldout,prime,18205416996049938569,64,True,fixed_base_screen,probable_prime,7,0,,,,40345,"[40367, 39815, 40345, 40063, 42166, 40524, 39278]",False
+heldout-0237,heldout,prime,18205416996049938569,64,True,sympy_isprime,prime,0,0,,,,48836,"[48836, 46256, 53812, 47097, 51217, 49782, 46756]",False
+heldout-0237,heldout,prime,18205416996049938569,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,22027656,"[21649643, 22136480, 22027656, 22361222, 22050428, 21767015, 21620675]",False
+heldout-0146,heldout,prime,63241,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,101641,"[113787, 107001, 106159, 101641, 100837, 99704, 101011]",False
+heldout-0146,heldout,prime,63241,16,True,fixed_base_screen,probable_prime,7,0,,,,4722,"[6454, 4873, 4722, 4241, 4495, 4842, 4651]",False
+heldout-0146,heldout,prime,63241,16,True,sympy_isprime,prime,0,0,,,,1406,"[2747, 1678, 1308, 1389, 1724, 1406, 1285]",False
+heldout-0146,heldout,prime,63241,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,221805,"[227663, 222614, 223324, 221805, 212022, 212880, 214280]",False
+exploratory-0031,exploratory,semiprime,47561,16,False,miller_grh_rational,composite,1,247,2,,,1895,"[3910, 3232, 2033, 1819, 1895, 1886, 1865]",False
+exploratory-0031,exploratory,semiprime,47561,16,False,sympy_isprime,composite,0,0,,,,1295,"[2172, 1589, 1285, 1253, 1234, 1295, 1344]",False
+exploratory-0031,exploratory,semiprime,47561,16,False,fixed_base_screen,composite,1,0,2,,,1964,"[3104, 2045, 1976, 1951, 1861, 1960, 1964]",False
+exploratory-0031,exploratory,semiprime,47561,16,False,miller_grh_conservative,composite,1,512,2,,,1958,"[2630, 2050, 1921, 1958, 1899, 2130, 1914]",False
+heldout-0256,heldout,random_odd,11820350187435169493,64,False,fixed_base_screen,composite,1,0,2,,,6110,"[11398, 6640, 6235, 6091, 6110, 5957, 5917]",False
+heldout-0256,heldout,random_odd,11820350187435169493,64,False,miller_grh_rational,composite,1,3951,2,,,6092,"[8348, 6376, 6092, 6070, 6178, 5936, 5897]",False
+heldout-0256,heldout,random_odd,11820350187435169493,64,False,miller_grh_conservative,composite,1,8192,2,,,6183,"[6811, 7139, 6183, 7255, 6019, 6065, 5984]",False
+heldout-0256,heldout,random_odd,11820350187435169493,64,False,sympy_isprime,composite,0,0,,,,6697,"[14276, 15875, 7186, 6659, 6612, 6613, 6697]",False
+heldout-0231,heldout,random_odd,194077817474677,48,False,miller_grh_conservative,composite,1,4608,2,,,4599,"[7620, 4634, 4636, 4599, 4558, 4460, 4523]",False
+heldout-0231,heldout,random_odd,194077817474677,48,False,fixed_base_screen,composite,1,0,2,,,4766,"[5940, 4962, 4582, 5592, 4506, 4689, 4766]",False
+heldout-0231,heldout,random_odd,194077817474677,48,False,sympy_isprime,composite,0,0,,,,5402,"[7534, 6120, 5443, 5362, 5402, 5352, 5234]",False
+heldout-0231,heldout,random_odd,194077817474677,48,False,miller_grh_rational,composite,1,2223,2,,,4697,"[5539, 4940, 4662, 4697, 4911, 4610, 4626]",False
+heldout-0258,heldout,random_odd,13490216784205977375,64,False,miller_grh_rational,composite,0,0,,3,,869,"[2243, 905, 787, 878, 790, 869, 829]",False
+heldout-0258,heldout,random_odd,13490216784205977375,64,False,fixed_base_screen,composite,0,0,,3,,981,"[1404, 1046, 1011, 980, 970, 981, 971]",False
+heldout-0258,heldout,random_odd,13490216784205977375,64,False,sympy_isprime,composite,0,0,,,,732,"[1108, 815, 717, 11987, 668, 732, 716]",False
+heldout-0258,heldout,random_odd,13490216784205977375,64,False,miller_grh_conservative,composite,0,0,,3,,807,"[992, 806, 807, 760, 845, 764, 816]",False
+exploratory-0099,exploratory,prime,147432211350379,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,15762584,"[15560584, 15762584, 15830326, 15473724, 15904936, 15613146, 16092845]",False
+exploratory-0099,exploratory,prime,147432211350379,48,True,fixed_base_screen,probable_prime,7,0,,,,25718,"[28380, 25718, 25177, 24489, 25117, 26282, 27511]",False
+exploratory-0099,exploratory,prime,147432211350379,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,7516471,"[7324740, 7419473, 7516471, 7645563, 7458744, 7665938, 7775408]",False
+exploratory-0099,exploratory,prime,147432211350379,48,True,sympy_isprime,prime,0,0,,,,23416,"[25279, 23706, 22056, 22918, 22135, 24396, 23416]",False
+heldout-0246,heldout,semiprime,12766729143379675291,64,False,miller_grh_rational,composite,1,3951,2,,,6313,"[11425, 6716, 6349, 6204, 6294, 6292, 6313]",False
+heldout-0246,heldout,semiprime,12766729143379675291,64,False,miller_grh_conservative,composite,1,8192,2,,,6207,"[7803, 6132, 6291, 5915, 6215, 6207, 6113]",False
+heldout-0246,heldout,semiprime,12766729143379675291,64,False,fixed_base_screen,composite,1,0,2,,,6256,"[7328, 6472, 6256, 6253, 6150, 6020, 6298]",False
+heldout-0246,heldout,semiprime,12766729143379675291,64,False,sympy_isprime,composite,0,0,,,,6940,"[9715, 7323, 7080, 6806, 6940, 6937, 6895]",False
+heldout-0238,heldout,prime,16539490603682732683,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,24535887,"[25380453, 24762743, 24194011, 23596447, 24535887, 25080511, 24297048]",False
+heldout-0238,heldout,prime,16539490603682732683,64,True,fixed_base_screen,probable_prime,7,0,,,,44273,"[50644, 44707, 44798, 44123, 43533, 44273, 40365]",False
+heldout-0238,heldout,prime,16539490603682732683,64,True,sympy_isprime,prime,0,0,,,,49499,"[65244, 50221, 48012, 44012, 49499, 49786, 46748]",False
+heldout-0238,heldout,prime,16539490603682732683,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,50478483,"[52045070, 49452119, 49564259, 50478483, 50969307, 51397669, 50189049]",False
+exploratory-0084,exploratory,semiprime,3169994689,32,False,sympy_isprime,composite,0,0,,,,5194,"[11916, 7305, 5727, 4909, 4783, 5194, 4651]",False
+exploratory-0084,exploratory,semiprime,3169994689,32,False,miller_grh_rational,composite,1,988,2,,,3774,"[20010, 3829, 3774, 3750, 3603, 3597, 5179]",False
+exploratory-0084,exploratory,semiprime,3169994689,32,False,fixed_base_screen,composite,1,0,2,,,3769,"[5289, 4133, 3748, 3769, 3750, 3762, 3778]",False
+exploratory-0084,exploratory,semiprime,3169994689,32,False,miller_grh_conservative,composite,1,2048,2,,,3684,"[4476, 4007, 3913, 3684, 3652, 3658, 3525]",False
+heldout-0191,heldout,prime,2860770313,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2032945,"[2025827, 2023389, 2032945, 2004756, 2052409, 2085251, 2057907]",False
+heldout-0191,heldout,prime,2860770313,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4266120,"[4237141, 4203164, 4266120, 4179661, 4343959, 4383141, 4275818]",False
+heldout-0191,heldout,prime,2860770313,32,True,sympy_isprime,prime,0,0,,,,5050,"[7045, 5691, 5093, 4968, 5050, 4916, 4981]",False
+heldout-0191,heldout,prime,2860770313,32,True,fixed_base_screen,probable_prime,7,0,,,,15741,"[15765, 14450, 15732, 15561, 17686, 15741, 16083]",False
+heldout-0164,heldout,random_odd,34195,16,False,miller_grh_conservative,composite,0,0,,5,,1494,"[3345, 1494, 1516, 1534, 834, 744, 782]",False
+heldout-0164,heldout,random_odd,34195,16,False,fixed_base_screen,composite,0,0,,5,,1825,"[1974, 1850, 1845, 1825, 1247, 934, 945]",False
+heldout-0164,heldout,random_odd,34195,16,False,miller_grh_rational,composite,0,0,,5,,891,"[1359, 1571, 1521, 891, 784, 789, 762]",False
+heldout-0164,heldout,random_odd,34195,16,False,sympy_isprime,composite,0,0,,,,736,"[1819, 1059, 1434, 736, 678, 706, 694]",False
+heldout-0169,heldout,prime,13018051,24,True,sympy_isprime,prime,0,0,,,,3147,"[10218, 4415, 3575, 3147, 3083, 3101, 2734]",False
+heldout-0169,heldout,prime,13018051,24,True,fixed_base_screen,probable_prime,7,0,,,,5852,"[7569, 6056, 6083, 5852, 5749, 5637, 5615]",False
+heldout-0169,heldout,prime,13018051,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,655758,"[666670, 644443, 656591, 658909, 654347, 651357, 655758]",False
+heldout-0169,heldout,prime,13018051,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,315924,"[323159, 309603, 313899, 318340, 315977, 311774, 315924]",False
+exploratory-0121,exploratory,prime,15852243130134692777,64,True,sympy_isprime,prime,0,0,,,,50677,"[61090, 52358, 50970, 50508, 50677, 50286, 50071]",False
+exploratory-0121,exploratory,prime,15852243130134692777,64,True,fixed_base_screen,probable_prime,7,0,,,,44474,"[47079, 43358, 44587, 45091, 44294, 44474, 43224]",False
+exploratory-0121,exploratory,prime,15852243130134692777,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,50660980,"[49664303, 50239329, 49575082, 50660980, 51833139, 51007393, 51964822]",False
+exploratory-0121,exploratory,prime,15852243130134692777,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,24223059,"[23519803, 23672894, 24991122, 25067081, 24783927, 24182451, 24223059]",False
+heldout-0225,heldout,semiprime,137522776561727,47,False,miller_grh_rational,composite,1,2131,2,,,5034,"[11580, 5034, 7836, 4731, 4870, 4575, 5158]",False
+heldout-0225,heldout,semiprime,137522776561727,47,False,fixed_base_screen,composite,1,0,2,,,4741,"[9470, 4980, 4647, 4741, 4819, 4537, 4530]",False
+heldout-0225,heldout,semiprime,137522776561727,47,False,sympy_isprime,composite,0,0,,,,5642,"[10941, 6604, 5889, 5642, 5259, 5184, 5375]",False
+heldout-0225,heldout,semiprime,137522776561727,47,False,miller_grh_conservative,composite,1,4418,2,,,4687,"[5727, 4687, 4772, 4599, 4832, 4564, 4443]",False
+heldout-0184,heldout,random_odd,13654379,24,False,miller_grh_rational,composite,1,556,2,,,2050,"[5968, 2179, 2000, 2036, 2050, 2098, 1937]",False
+heldout-0184,heldout,random_odd,13654379,24,False,miller_grh_conservative,composite,1,1152,2,,,2006,"[4811, 2239, 1955, 2006, 2001, 1891, 2136]",False
+heldout-0184,heldout,random_odd,13654379,24,False,sympy_isprime,composite,0,0,,,,3072,"[7191, 4029, 3072, 3234, 2826, 2950, 2782]",False
+heldout-0184,heldout,random_odd,13654379,24,False,fixed_base_screen,composite,1,0,2,,,1999,"[3116, 2177, 1999, 1927, 2059, 1995, 1935]",False
+exploratory-0064,exploratory,random_odd,16312501,24,False,fixed_base_screen,composite,1,0,2,,,2223,"[5630, 2558, 2205, 2223, 2327, 2160, 2095]",False
+exploratory-0064,exploratory,random_odd,16312501,24,False,miller_grh_rational,composite,1,556,2,,,2247,"[4204, 2202, 2247, 2164, 2305, 2205, 2360]",False
+exploratory-0064,exploratory,random_odd,16312501,24,False,miller_grh_conservative,composite,1,1152,2,,,2121,"[2339, 2236, 2127, 2121, 2120, 2051, 2005]",False
+exploratory-0064,exploratory,random_odd,16312501,24,False,sympy_isprime,composite,0,0,,,,3239,"[5554, 3548, 3408, 2923, 2928, 3043, 3239]",False
+exploratory-0074,exploratory,prime,3802475267,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2167404,"[2195952, 2166910, 2167404, 2229228, 2176678, 2147885, 2166119]",False
+exploratory-0074,exploratory,prime,3802475267,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4648316,"[4700050, 4655949, 4990730, 4638457, 4648316, 4566334, 4588019]",False
+exploratory-0074,exploratory,prime,3802475267,32,True,fixed_base_screen,probable_prime,7,0,,,,17261,"[18291, 17657, 17522, 17012, 17261, 16535, 15285]",False
+exploratory-0074,exploratory,prime,3802475267,32,True,sympy_isprime,prime,0,0,,,,5628,"[7822, 6575, 5628, 5946, 5523, 4950, 5307]",False
+exploratory-0008,exploratory,edge,41,6,True,fixed_base_screen,probable_prime,7,0,,,,2820,"[7951, 3201, 3014, 2820, 2820, 2766, 2806]",False
+exploratory-0008,exploratory,edge,41,6,True,miller_grh_conservative,prime_under_grh,38,39,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,7251,"[12088, 7244, 7571, 7405, 7146, 7224, 7251]",False
+exploratory-0008,exploratory,edge,41,6,True,sympy_isprime,prime,0,0,,,,750,"[1352, 869, 750, 690, 807, 696, 691]",False
+exploratory-0008,exploratory,edge,41,6,True,miller_grh_rational,prime_under_grh,34,35,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,6705,"[7767, 7193, 6705, 6668, 6620, 6725, 6671]",False
+heldout-0168,heldout,prime,16582927,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,336350,"[350544, 331068, 326757, 343773, 336350, 390087, 335016]",False
+heldout-0168,heldout,prime,16582927,24,True,sympy_isprime,prime,0,0,,,,3212,"[6163, 3860, 3212, 2825, 3149, 3543, 3211]",False
+heldout-0168,heldout,prime,16582927,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,711542,"[679679, 676913, 693140, 711542, 712017, 795943, 753422]",False
+heldout-0168,heldout,prime,16582927,24,True,fixed_base_screen,probable_prime,7,0,,,,5674,"[6716, 5500, 5744, 5628, 5674, 6069, 5529]",False
+exploratory-0111,exploratory,random_odd,226379385094221,48,False,miller_grh_conservative,composite,0,0,,3,,857,"[2902, 942, 810, 852, 857, 857, 799]",False
+exploratory-0111,exploratory,random_odd,226379385094221,48,False,fixed_base_screen,composite,0,0,,3,,1002,"[1730, 1063, 954, 929, 1002, 1035, 960]",False
+exploratory-0111,exploratory,random_odd,226379385094221,48,False,miller_grh_rational,composite,0,0,,3,,840,"[1064, 840, 856, 826, 839, 858, 840]",False
+exploratory-0111,exploratory,random_odd,226379385094221,48,False,sympy_isprime,composite,0,0,,,,723,"[1388, 794, 713, 723, 720, 772, 695]",False
+exploratory-0071,exploratory,prime,4038229193,32,True,fixed_base_screen,probable_prime,7,0,,,,17143,"[25293, 17458, 17034, 19285, 17143, 16506, 15752]",False
+exploratory-0071,exploratory,prime,4038229193,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2191411,"[2247394, 2191411, 2195613, 2204425, 2131149, 2131200, 2173756]",False
+exploratory-0071,exploratory,prime,4038229193,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4612667,"[4618529, 4630058, 4612667, 4621947, 4596384, 4518279, 4557800]",False
+exploratory-0071,exploratory,prime,4038229193,32,True,sympy_isprime,prime,0,0,,,,5899,"[8364, 6484, 5544, 5899, 5908, 5403, 5724]",False
+heldout-0203,heldout,semiprime,1824992957,31,False,fixed_base_screen,composite,1,0,2,,,3591,"[8868, 4041, 3682, 3591, 3462, 3538, 3308]",False
+heldout-0203,heldout,semiprime,1824992957,31,False,miller_grh_conservative,composite,1,1922,2,,,3406,"[6277, 3918, 3380, 3371, 3344, 3437, 3406]",False
+heldout-0203,heldout,semiprime,1824992957,31,False,miller_grh_rational,composite,1,927,2,,,3549,"[4272, 3680, 3500, 3612, 3549, 3364, 3401]",False
+heldout-0203,heldout,semiprime,1824992957,31,False,sympy_isprime,composite,0,0,,,,4684,"[7591, 5728, 4880, 4684, 4498, 4387, 4345]",False
+heldout-0179,heldout,semiprime,10819513,24,False,sympy_isprime,composite,0,0,,,,3652,"[9359, 4444, 3652, 3017, 3041, 3677, 3214]",False
+heldout-0179,heldout,semiprime,10819513,24,False,fixed_base_screen,composite,1,0,2,,,2253,"[4143, 2458, 2158, 2150, 2207, 2253, 2305]",False
+heldout-0179,heldout,semiprime,10819513,24,False,miller_grh_rational,composite,1,556,2,,,2310,"[3566, 2381, 2092, 2115, 2554, 2049, 2310]",False
+heldout-0179,heldout,semiprime,10819513,24,False,miller_grh_conservative,composite,1,1152,2,,,2267,"[2482, 2435, 2366, 2128, 2267, 2117, 2244]",False
+exploratory-0129,exploratory,semiprime,12389754085227813223,64,False,miller_grh_conservative,composite,1,8192,2,,,5847,"[14240, 5979, 5814, 5844, 5702, 5881, 5847]",False
+exploratory-0129,exploratory,semiprime,12389754085227813223,64,False,fixed_base_screen,composite,1,0,2,,,6090,"[8011, 6201, 6097, 5850, 5753, 6072, 6090]",False
+exploratory-0129,exploratory,semiprime,12389754085227813223,64,False,miller_grh_rational,composite,1,3951,2,,,5954,"[7077, 6522, 5947, 5954, 5915, 6153, 5948]",False
+exploratory-0129,exploratory,semiprime,12389754085227813223,64,False,sympy_isprime,composite,0,0,,,,6602,"[9235, 7335, 6602, 6594, 6487, 6997, 6533]",False
+heldout-0167,heldout,prime,14956597,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,329337,"[332644, 321592, 328368, 329392, 329337, 324405, 342085]",False
+heldout-0167,heldout,prime,14956597,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,676660,"[733721, 676660, 670113, 680820, 657225, 706983, 676132]",False
+heldout-0167,heldout,prime,14956597,24,True,sympy_isprime,prime,0,0,,,,3581,"[5418, 4197, 3581, 3138, 3647, 3201, 3150]",False
+heldout-0167,heldout,prime,14956597,24,True,fixed_base_screen,probable_prime,7,0,,,,5922,"[6941, 6327, 5977, 5903, 5922, 5639, 5777]",False
+heldout-0149,heldout,semiprime,20711,15,False,sympy_isprime,composite,0,0,,,,1197,"[3122, 1493, 1172, 1191, 1197, 1240, 1192]",False
+heldout-0149,heldout,semiprime,20711,15,False,miller_grh_rational,composite,1,218,2,,,1659,"[5225, 1969, 1659, 1615, 1627, 1776, 1608]",False
+heldout-0149,heldout,semiprime,20711,15,False,fixed_base_screen,composite,1,0,2,,,1708,"[2521, 1765, 1708, 1630, 1718, 1694, 1687]",False
+heldout-0149,heldout,semiprime,20711,15,False,miller_grh_conservative,composite,1,450,2,,,1668,"[2258, 1708, 1668, 1632, 1695, 1664, 1615]",False
+heldout-0195,heldout,prime,2918594309,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2273530,"[2310062, 2192820, 2194758, 2267185, 2273530, 2312098, 2314137]",False
+heldout-0195,heldout,prime,2918594309,32,True,fixed_base_screen,probable_prime,7,0,,,,17224,"[18485, 17241, 16818, 17026, 15484, 17504, 17224]",False
+heldout-0195,heldout,prime,2918594309,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4680314,"[4834419, 4607408, 4570638, 4638435, 4762083, 4750996, 4680314]",False
+heldout-0195,heldout,prime,2918594309,32,True,sympy_isprime,prime,0,0,,,,5441,"[7922, 5900, 4809, 5441, 4825, 5495, 5106]",False
+exploratory-0094,exploratory,prime,199499424938663,48,True,sympy_isprime,prime,0,0,,,,24103,"[31573, 24602, 24103, 23102, 23388, 24000, 25295]",False
+exploratory-0094,exploratory,prime,199499424938663,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,16411436,"[16410429, 16275905, 16201893, 16411436, 16501274, 16655888, 16845520]",False
+exploratory-0094,exploratory,prime,199499424938663,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,7798164,"[7650715, 7798164, 7737092, 7773789, 7871058, 8072248, 8091494]",False
+exploratory-0094,exploratory,prime,199499424938663,48,True,fixed_base_screen,probable_prime,7,0,,,,26424,"[26285, 26424, 25514, 26462, 27564, 26108, 26756]",False
+exploratory-0073,exploratory,prime,2332073041,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2000163,"[2025728, 2034831, 1974492, 2000163, 1992432, 1988813, 2016283]",False
+exploratory-0073,exploratory,prime,2332073041,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4161995,"[4126827, 4151578, 4161995, 4150447, 4181446, 4211879, 4203972]",False
+exploratory-0073,exploratory,prime,2332073041,32,True,fixed_base_screen,probable_prime,7,0,,,,15126,"[15824, 15126, 15028, 14995, 15316, 15146, 15106]",False
+exploratory-0073,exploratory,prime,2332073041,32,True,sympy_isprime,prime,0,0,,,,5811,"[7902, 5635, 5671, 5811, 12647, 5923, 4970]",False
+heldout-0187,heldout,random_odd,13132717,24,False,fixed_base_screen,composite,0,0,,13,,1035,"[3235, 1601, 1019, 978, 1025, 1037, 1035]",False
+heldout-0187,heldout,random_odd,13132717,24,False,miller_grh_conservative,composite,0,0,,13,,878,"[2440, 964, 861, 816, 840, 882, 878]",False
+heldout-0187,heldout,random_odd,13132717,24,False,sympy_isprime,composite,0,0,,,,803,"[2081, 971, 803, 682, 744, 804, 716]",False
+heldout-0187,heldout,random_odd,13132717,24,False,miller_grh_rational,composite,0,0,,13,,938,"[1697, 938, 926, 946, 922, 1006, 906]",False
+exploratory-0065,exploratory,random_odd,14652719,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,759047,"[763420, 747662, 735363, 759047, 747775, 779427, 760648]",False
+exploratory-0065,exploratory,random_odd,14652719,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,367839,"[385178, 367839, 360324, 355891, 372030, 364862, 369089]",False
+exploratory-0065,exploratory,random_odd,14652719,24,True,fixed_base_screen,probable_prime,7,0,,,,6248,"[7285, 6170, 6254, 6047, 6248, 6462, 5807]",False
+exploratory-0065,exploratory,random_odd,14652719,24,True,sympy_isprime,prime,0,0,,,,3283,"[6198, 3716, 3550, 3021, 3283, 3209, 3210]",False
+heldout-0222,heldout,semiprime,160680347403679,48,False,sympy_isprime,composite,0,0,,,,6094,"[13613, 7187, 6094, 5568, 5463, 6868, 5334]",False
+heldout-0222,heldout,semiprime,160680347403679,48,False,miller_grh_rational,composite,1,2223,2,,,4921,"[7653, 5314, 4921, 4734, 4683, 19778, 4800]",False
+heldout-0222,heldout,semiprime,160680347403679,48,False,miller_grh_conservative,composite,1,4608,2,,,4854,"[5306, 4822, 4892, 4854, 4730, 4858, 4716]",False
+heldout-0222,heldout,semiprime,160680347403679,48,False,fixed_base_screen,composite,1,0,2,,,4933,"[5650, 5170, 4848, 4839, 4771, 4933, 5798]",False
+exploratory-0040,exploratory,random_odd,40853,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,97921,"[105380, 97921, 97537, 96609, 99450, 96785, 98852]",False
+exploratory-0040,exploratory,random_odd,40853,16,True,fixed_base_screen,probable_prime,7,0,,,,4904,"[6086, 4931, 7255, 4452, 4760, 4904, 4505]",False
+exploratory-0040,exploratory,random_odd,40853,16,True,sympy_isprime,prime,0,0,,,,1438,"[2173, 1689, 1421, 1369, 1335, 1652, 1438]",False
+exploratory-0040,exploratory,random_odd,40853,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,204724,"[204724, 202926, 207088, 202594, 204490, 207485, 206806]",False
+exploratory-0047,exploratory,prime,9775379,24,True,sympy_isprime,prime,0,0,,,,3219,"[8585, 4449, 3219, 3031, 3082, 3301, 3198]",False
+exploratory-0047,exploratory,prime,9775379,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,307028,"[316416, 307028, 304610, 303090, 306633, 320710, 308039]",False
+exploratory-0047,exploratory,prime,9775379,24,True,fixed_base_screen,probable_prime,7,0,,,,5596,"[6168, 5556, 5494, 5471, 5596, 5646, 5681]",False
+exploratory-0047,exploratory,prime,9775379,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,642024,"[646517, 641359, 637473, 635063, 646899, 664109, 642024]",False
+exploratory-0101,exploratory,semiprime,154082338308319,48,False,fixed_base_screen,composite,1,0,2,,,4869,"[11102, 4942, 4460, 4495, 5733, 4544, 4869]",False
+exploratory-0101,exploratory,semiprime,154082338308319,48,False,sympy_isprime,composite,0,0,,,,5256,"[8460, 6374, 5256, 5054, 5081, 5474, 5138]",False
+exploratory-0101,exploratory,semiprime,154082338308319,48,False,miller_grh_rational,composite,1,2223,2,,,4627,"[6200, 4627, 4557, 4454, 4459, 4731, 4847]",False
+exploratory-0101,exploratory,semiprime,154082338308319,48,False,miller_grh_conservative,composite,1,4608,2,,,4393,"[4858, 4718, 4265, 4312, 4393, 5230, 4381]",False
+heldout-0175,heldout,semiprime,7822229,23,False,miller_grh_conservative,composite,1,1058,2,,,2169,"[6150, 2458, 2355, 1968, 2157, 2169, 2089]",False
+heldout-0175,heldout,semiprime,7822229,23,False,miller_grh_rational,composite,1,511,2,,,2131,"[4116, 2347, 2131, 2028, 2179, 2089, 2051]",False
+heldout-0175,heldout,semiprime,7822229,23,False,fixed_base_screen,composite,1,0,2,,,2273,"[2856, 2739, 2267, 2131, 2308, 2129, 2273]",False
+heldout-0175,heldout,semiprime,7822229,23,False,sympy_isprime,composite,0,0,,,,3286,"[5761, 4048, 3286, 3149, 3023, 3023, 3451]",False
+heldout-0232,heldout,random_odd,271612525745765,48,False,miller_grh_rational,composite,0,0,,5,,905,"[2792, 990, 868, 905, 845, 924, 866]",False
+heldout-0232,heldout,random_odd,271612525745765,48,False,miller_grh_conservative,composite,0,0,,5,,873,"[2038, 883, 864, 819, 860, 873, 889]",False
+heldout-0232,heldout,random_odd,271612525745765,48,False,fixed_base_screen,composite,0,0,,5,,1076,"[2043, 1241, 1012, 1076, 1063, 1084, 1015]",False
+heldout-0232,heldout,random_odd,271612525745765,48,False,sympy_isprime,composite,0,0,,,,766,"[1754, 771, 824, 763, 685, 764, 766]",False
+heldout-0223,heldout,semiprime,182394901534831,48,False,sympy_isprime,composite,0,0,,,,5371,"[11402, 6469, 5371, 5351, 5140, 5661, 5230]",False
+heldout-0223,heldout,semiprime,182394901534831,48,False,miller_grh_rational,composite,1,2223,2,,,4772,"[7415, 5074, 4635, 4681, 5720, 4615, 4772]",False
+heldout-0223,heldout,semiprime,182394901534831,48,False,miller_grh_conservative,composite,1,4608,2,,,4634,"[5473, 4439, 4634, 4445, 4539, 5506, 4753]",False
+heldout-0223,heldout,semiprime,182394901534831,48,False,fixed_base_screen,composite,1,0,2,,,4612,"[5063, 4667, 4612, 4502, 4630, 4510, 4577]",False
+exploratory-0051,exploratory,prime,11177069,24,True,sympy_isprime,prime,0,0,,,,3294,"[8524, 4604, 3332, 3268, 3294, 3193, 3103]",False
+exploratory-0051,exploratory,prime,11177069,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,338355,"[361368, 336818, 331194, 334674, 338355, 354050, 351018]",False
+exploratory-0051,exploratory,prime,11177069,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,688374,"[702883, 688125, 688374, 678878, 690435, 730966, 680416]",False
+exploratory-0051,exploratory,prime,11177069,24,True,fixed_base_screen,probable_prime,7,0,,,,6194,"[6713, 6194, 5765, 6027, 6390, 6090, 6204]",False
+heldout-0153,heldout,semiprime,26441,15,False,miller_grh_rational,composite,1,218,2,,,1935,"[4103, 2441, 2000, 1900, 1935, 1827, 1788]",False
+heldout-0153,heldout,semiprime,26441,15,False,miller_grh_conservative,composite,1,450,2,,,1867,"[2695, 2269, 1927, 1825, 1755, 1727, 1867]",False
+heldout-0153,heldout,semiprime,26441,15,False,sympy_isprime,composite,0,0,,,,1258,"[1958, 1444, 1299, 1258, 1246, 1169, 1140]",False
+heldout-0153,heldout,semiprime,26441,15,False,fixed_base_screen,composite,1,0,2,,,1854,"[2497, 2102, 1874, 1810, 1854, 1776, 1774]",False
+heldout-0157,heldout,random_odd,62213,16,True,fixed_base_screen,probable_prime,7,0,,,,4767,"[9880, 5106, 4704, 4632, 4661, 4907, 4767]",False
+heldout-0157,heldout,random_odd,62213,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,103128,"[106317, 103820, 99429, 98499, 113256, 102557, 103128]",False
+heldout-0157,heldout,random_odd,62213,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,210356,"[213439, 210356, 207096, 208195, 207345, 219126, 218393]",False
+heldout-0157,heldout,random_odd,62213,16,True,sympy_isprime,prime,0,0,,,,1404,"[1907, 1371, 1424, 1259, 1406, 1363, 1404]",False
+heldout-0219,heldout,prime,267639841782799,48,True,fixed_base_screen,probable_prime,7,0,,,,25520,"[32835, 25029, 26583, 25442, 25520, 24707, 28757]",False
+heldout-0219,heldout,prime,267639841782799,48,True,sympy_isprime,prime,0,0,,,,23043,"[26880, 23043, 23403, 23336, 22526, 21663, 21884]",False
+heldout-0219,heldout,prime,267639841782799,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,7551295,"[7931845, 7453279, 7461246, 7790744, 7629963, 7551295, 7374506]",False
+heldout-0219,heldout,prime,267639841782799,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,15563808,"[16035047, 15216602, 15330715, 16021952, 15708511, 15427387, 15563808]",False
+exploratory-0118,exploratory,prime,9826430820895941503,64,True,fixed_base_screen,probable_prime,7,0,,,,41292,"[50725, 41292, 41607, 40956, 42599, 41249, 41022]",False
+exploratory-0118,exploratory,prime,9826430820895941503,64,True,sympy_isprime,prime,0,0,,,,46619,"[48108, 46503, 47003, 43129, 55763, 46319, 46619]",False
+exploratory-0118,exploratory,prime,9826430820895941503,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,47306422,"[47306422, 46720304, 46714973, 48991492, 47425255, 47874352, 47085728]",False
+exploratory-0118,exploratory,prime,9826430820895941503,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,23060459,"[22350112, 23060459, 23110380, 23551527, 23083599, 22515641, 22985004]",False
+heldout-0198,heldout,semiprime,2957844811,32,False,miller_grh_conservative,composite,1,2048,2,,,3267,"[9077, 3267, 3361, 3111, 3258, 3282, 3100]",False
+heldout-0198,heldout,semiprime,2957844811,32,False,sympy_isprime,composite,0,0,,,,4624,"[11294, 5750, 5079, 4624, 4293, 4300, 4146]",False
+heldout-0198,heldout,semiprime,2957844811,32,False,fixed_base_screen,composite,1,0,2,,,3342,"[5009, 3614, 3342, 3333, 3361, 3135, 3297]",False
+heldout-0198,heldout,semiprime,2957844811,32,False,miller_grh_rational,composite,1,988,2,,,3301,"[4068, 3572, 3202, 3210, 3316, 3105, 3301]",False
+exploratory-0002,exploratory,edge,0,0,False,miller_grh_conservative,not_prime,0,0,,,,623,"[2188, 831, 605, 594, 680, 614, 623]",False
+exploratory-0002,exploratory,edge,0,0,False,fixed_base_screen,not_prime,0,0,,,,792,"[1937, 818, 858, 792, 747, 748, 757]",False
+exploratory-0002,exploratory,edge,0,0,False,sympy_isprime,not_prime,0,0,,,,615,"[1744, 666, 591, 610, 615, 639, 615]",False
+exploratory-0002,exploratory,edge,0,0,False,miller_grh_rational,not_prime,0,0,,,,571,"[1544, 677, 571, 564, 558, 538, 575]",False
+heldout-0199,heldout,semiprime,3694209031,32,False,miller_grh_rational,composite,1,988,2,,,3159,"[9160, 3721, 3156, 3075, 3228, 3159, 3140]",False
+heldout-0199,heldout,semiprime,3694209031,32,False,miller_grh_conservative,composite,1,2048,2,,,3264,"[4056, 3251, 3300, 3264, 3113, 3146, 3284]",False
+heldout-0199,heldout,semiprime,3694209031,32,False,sympy_isprime,composite,0,0,,,,4221,"[7669, 5320, 4263, 4146, 4221, 4110, 4148]",False
+heldout-0199,heldout,semiprime,3694209031,32,False,fixed_base_screen,composite,1,0,2,,,3211,"[4012, 3273, 3205, 3211, 3146, 3144, 3265]",False
+heldout-0194,heldout,prime,3629882359,32,True,fixed_base_screen,probable_prime,7,0,,,,18836,"[24267, 18862, 18686, 18316, 18892, 18446, 18836]",False
+heldout-0194,heldout,prime,3629882359,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2460467,"[2427320, 2440047, 2837586, 2460467, 2462970, 2413020, 2508303]",False
+heldout-0194,heldout,prime,3629882359,32,True,sympy_isprime,prime,0,0,,,,5846,"[7196, 6379, 6155, 5192, 5534, 5846, 5412]",False
+heldout-0194,heldout,prime,3629882359,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,5168063,"[5123557, 5149777, 5243911, 5168063, 5207677, 5150563, 5182091]",False
+heldout-0160,heldout,random_odd,33341,16,False,sympy_isprime,composite,0,0,,,,756,"[1820, 1211, 761, 756, 716, 699, 717]",False
+heldout-0160,heldout,random_odd,33341,16,False,fixed_base_screen,composite,0,0,,7,,1000,"[2834, 1206, 1000, 932, 939, 1076, 953]",False
+heldout-0160,heldout,random_odd,33341,16,False,miller_grh_conservative,composite,0,0,,7,,792,"[2229, 909, 869, 792, 774, 790, 742]",False
+heldout-0160,heldout,random_odd,33341,16,False,miller_grh_rational,composite,0,0,,7,,826,"[1830, 1087, 805, 825, 826, 832, 819]",False
+heldout-0156,heldout,semiprime,47053,16,False,miller_grh_rational,composite,1,247,2,,,1903,"[6166, 2499, 2192, 1857, 1810, 1802, 1903]",False
+heldout-0156,heldout,semiprime,47053,16,False,miller_grh_conservative,composite,1,512,2,,,1827,"[4194, 2122, 1921, 1827, 1753, 1746, 1787]",False
+heldout-0156,heldout,semiprime,47053,16,False,fixed_base_screen,composite,1,0,2,,,1942,"[2593, 2160, 2149, 1938, 1942, 1904, 1830]",False
+heldout-0156,heldout,semiprime,47053,16,False,sympy_isprime,composite,0,0,,,,1333,"[2039, 1522, 1457, 1333, 1274, 1241, 1201]",False
+heldout-0211,heldout,random_odd,3348384811,32,False,fixed_base_screen,composite,1,0,2,,,3298,"[9157, 3652, 3226, 3384, 3298, 3288, 3209]",False
+heldout-0211,heldout,random_odd,3348384811,32,False,miller_grh_rational,composite,1,988,2,,,3362,"[4809, 3459, 3459, 3333, 3359, 3362, 3157]",False
+heldout-0211,heldout,random_odd,3348384811,32,False,sympy_isprime,composite,0,0,,,,4483,"[7986, 5413, 4602, 4483, 4365, 4399, 4205]",False
+heldout-0211,heldout,random_odd,3348384811,32,False,miller_grh_conservative,composite,1,2048,2,,,3329,"[4013, 3389, 3158, 3346, 3205, 3329, 3165]",False
+exploratory-0110,exploratory,random_odd,279939104803549,48,False,miller_grh_rational,composite,1,2223,2,,,4774,"[10636, 4853, 4754, 4891, 4644, 4774, 4767]",False
+exploratory-0110,exploratory,random_odd,279939104803549,48,False,fixed_base_screen,composite,1,0,2,,,4747,"[5840, 5008, 4747, 4710, 4711, 4718, 4797]",False
+exploratory-0110,exploratory,random_odd,279939104803549,48,False,miller_grh_conservative,composite,1,4608,2,,,4845,"[5307, 4934, 4845, 4735, 7232, 4756, 4581]",False
+exploratory-0110,exploratory,random_odd,279939104803549,48,False,sympy_isprime,composite,0,0,,,,894,"[1246, 1010, 894, 907, 854, 826, 796]",False
+heldout-0196,heldout,prime,2286171919,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4342571,"[4332893, 4336237, 4362151, 4342571, 4355475, 4389583, 4272636]",False
+heldout-0196,heldout,prime,2286171919,32,True,fixed_base_screen,probable_prime,7,0,,,,16740,"[17162, 16463, 16675, 16740, 16472, 17278, 17181]",False
+heldout-0196,heldout,prime,2286171919,32,True,sympy_isprime,prime,0,0,,,,5138,"[6895, 5561, 5440, 4905, 4898, 4777, 5138]",False
+heldout-0196,heldout,prime,2286171919,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2081173,"[2081173, 2080364, 2072394, 2089289, 2085829, 2121821, 2045270]",False
+heldout-0178,heldout,semiprime,9565511,24,False,sympy_isprime,composite,0,0,,,,3003,"[11620, 4330, 3458, 2878, 3003, 2771, 2657]",False
+heldout-0178,heldout,semiprime,9565511,24,False,fixed_base_screen,composite,1,0,2,,,1949,"[4534, 2290, 2029, 1949, 1926, 1930, 1922]",False
+heldout-0178,heldout,semiprime,9565511,24,False,miller_grh_rational,composite,1,556,2,,,2111,"[3274, 2276, 2111, 2035, 2033, 9656, 2040]",False
+heldout-0178,heldout,semiprime,9565511,24,False,miller_grh_conservative,composite,1,1152,2,,,2032,"[2474, 2270, 2032, 2092, 1944, 1929, 1844]",False
+heldout-0235,heldout,random_odd,249836479064141,48,False,miller_grh_conservative,composite,1,4608,2,,,4470,"[10188, 4586, 4470, 4413, 4402, 4483, 4367]",False
+heldout-0235,heldout,random_odd,249836479064141,48,False,fixed_base_screen,composite,1,0,2,,,4500,"[5615, 4500, 4438, 4523, 4443, 4428, 4521]",False
+heldout-0235,heldout,random_odd,249836479064141,48,False,miller_grh_rational,composite,1,2223,2,,,4510,"[5223, 4605, 4468, 4471, 4438, 4543, 4510]",False
+heldout-0235,heldout,random_odd,249836479064141,48,False,sympy_isprime,composite,0,0,,,,993,"[1302, 1061, 1006, 993, 991, 888, 935]",False
+heldout-0151,heldout,semiprime,35183,16,False,miller_grh_conservative,composite,1,512,2,,,1656,"[5408, 1762, 1722, 1656, 1634, 1598, 1645]",False
+heldout-0151,heldout,semiprime,35183,16,False,sympy_isprime,composite,0,0,,,,1162,"[2670, 1387, 1208, 1120, 1141, 1162, 1120]",False
+heldout-0151,heldout,semiprime,35183,16,False,fixed_base_screen,composite,1,0,2,,,1651,"[2439, 1868, 1674, 1601, 1651, 1641, 1635]",False
+heldout-0151,heldout,semiprime,35183,16,False,miller_grh_rational,composite,1,247,2,,,1632,"[5447, 1852, 1667, 1603, 1596, 1632, 1608]",False
+heldout-0162,heldout,random_odd,65225,16,False,fixed_base_screen,composite,0,0,,5,,927,"[2802, 1025, 905, 908, 927, 928, 903]",False
+heldout-0162,heldout,random_odd,65225,16,False,miller_grh_rational,composite,0,0,,5,,804,"[2071, 921, 810, 798, 804, 799, 733]",False
+heldout-0162,heldout,random_odd,65225,16,False,sympy_isprime,composite,0,0,,,,652,"[1187, 732, 652, 648, 651, 689, 622]",False
+heldout-0162,heldout,random_odd,65225,16,False,miller_grh_conservative,composite,0,0,,5,,779,"[1073, 884, 721, 735, 769, 781, 779]",False
+exploratory-0091,exploratory,random_odd,3043601733,32,False,fixed_base_screen,composite,0,0,,3,,970,"[2449, 1158, 1122, 970, 938, 940, 955]",False
+exploratory-0091,exploratory,random_odd,3043601733,32,False,miller_grh_conservative,composite,0,0,,3,,781,"[1903, 781, 857, 751, 765, 783, 753]",False
+exploratory-0091,exploratory,random_odd,3043601733,32,False,sympy_isprime,composite,0,0,,,,692,"[1319, 699, 753, 692, 598, 626, 595]",False
+exploratory-0091,exploratory,random_odd,3043601733,32,False,miller_grh_rational,composite,0,0,,3,,788,"[1004, 838, 788, 928, 782, 750, 750]",False
+heldout-0177,heldout,semiprime,11233597,24,False,sympy_isprime,composite,0,0,,,,3048,"[8217, 4810, 3420, 3048, 2922, 2790, 2739]",False
+heldout-0177,heldout,semiprime,11233597,24,False,miller_grh_conservative,composite,1,1152,2,,,2040,"[3956, 2184, 1939, 1998, 1957, 2045, 2040]",False
+heldout-0177,heldout,semiprime,11233597,24,False,miller_grh_rational,composite,1,556,2,,,2088,"[2692, 2357, 2043, 1936, 1891, 2092, 2088]",False
+heldout-0177,heldout,semiprime,11233597,24,False,fixed_base_screen,composite,1,0,2,,,2080,"[2503, 2167, 2069, 2034, 2105, 2036, 2080]",False
+exploratory-0029,exploratory,semiprime,37769,16,False,fixed_base_screen,composite,1,0,2,,,1821,"[4931, 1972, 1821, 1763, 1768, 1726, 1894]",False
+exploratory-0029,exploratory,semiprime,37769,16,False,sympy_isprime,composite,0,0,,,,1225,"[2332, 1404, 1189, 1154, 1269, 1124, 1225]",False
+exploratory-0029,exploratory,semiprime,37769,16,False,miller_grh_conservative,composite,1,512,2,,,1803,"[2880, 1869, 1753, 1803, 1772, 1861, 1729]",False
+exploratory-0029,exploratory,semiprime,37769,16,False,miller_grh_rational,composite,1,247,2,,,1860,"[2207, 1921, 1914, 1860, 1818, 1753, 1849]",False
+exploratory-0027,exploratory,prime,65147,16,True,sympy_isprime,prime,0,0,,,,2591,"[5280, 3575, 3023, 2591, 2530, 2568, 2330]",False
+exploratory-0027,exploratory,prime,65147,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,229232,"[240543, 230256, 229232, 235273, 225842, 226908, 222907]",False
+exploratory-0027,exploratory,prime,65147,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,107980,"[110685, 107716, 105922, 108722, 107980, 108754, 107342]",False
+exploratory-0027,exploratory,prime,65147,16,True,fixed_base_screen,probable_prime,7,0,,,,4670,"[5302, 4620, 5031, 4700, 4510, 4670, 4563]",False
+heldout-0172,heldout,prime,14231933,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,352170,"[361010, 344271, 350140, 352170, 377458, 349097, 355169]",False
+heldout-0172,heldout,prime,14231933,24,True,fixed_base_screen,probable_prime,7,0,,,,6048,"[6371, 6164, 5602, 6048, 6154, 5818, 5779]",False
+heldout-0172,heldout,prime,14231933,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,717750,"[716450, 711168, 717750, 717998, 735695, 690177, 735832]",False
+heldout-0172,heldout,prime,14231933,24,True,sympy_isprime,prime,0,0,,,,3068,"[5261, 3638, 2912, 2968, 3304, 3068, 2875]",False
+heldout-0185,heldout,random_odd,13853851,24,False,miller_grh_rational,composite,0,0,,11,,785,"[2471, 913, 810, 785, 779, 785, 728]",False
+heldout-0185,heldout,random_odd,13853851,24,False,fixed_base_screen,composite,0,0,,11,,931,"[2120, 1272, 950, 924, 931, 918, 879]",False
+heldout-0185,heldout,random_odd,13853851,24,False,sympy_isprime,composite,0,0,,,,698,"[1776, 794, 782, 683, 638, 698, 668]",False
+heldout-0185,heldout,random_odd,13853851,24,False,miller_grh_conservative,composite,0,0,,11,,790,"[1908, 818, 790, 815, 730, 780, 790]",False
+exploratory-0068,exploratory,random_odd,11575351,24,False,sympy_isprime,composite,0,0,,,,697,"[1792, 1937, 694, 702, 697, 679, 650]",False
+exploratory-0068,exploratory,random_odd,11575351,24,False,fixed_base_screen,composite,0,0,,17,,959,"[2329, 1168, 959, 934, 949, 954, 985]",False
+exploratory-0068,exploratory,random_odd,11575351,24,False,miller_grh_rational,composite,0,0,,17,,823,"[1908, 800, 841, 908, 823, 755, 801]",False
+exploratory-0068,exploratory,random_odd,11575351,24,False,miller_grh_conservative,composite,0,0,,17,,804,"[1202, 936, 787, 795, 793, 804, 849]",False
+exploratory-0016,exploratory,pseudoprime,3215031751,32,False,sympy_isprime,composite,0,0,,,,5215,"[11803, 6878, 5344, 4756, 5007, 5215, 4929]",False
+exploratory-0016,exploratory,pseudoprime,3215031751,32,False,fixed_base_screen,composite,5,0,11,,,11512,"[17331, 14301, 11512, 11445, 11499, 13663, 11439]",False
+exploratory-0016,exploratory,pseudoprime,3215031751,32,False,miller_grh_rational,composite,10,988,11,,,21343,"[26829, 24121, 21648, 21126, 21033, 21343, 20945]",False
+exploratory-0016,exploratory,pseudoprime,3215031751,32,False,miller_grh_conservative,composite,10,2048,11,,,21692,"[26963, 22579, 21420, 21477, 21239, 21692, 24458]",False
+exploratory-0131,exploratory,semiprime,12276657930677944729,64,False,miller_grh_conservative,composite,1,8192,2,,,5956,"[14643, 6421, 5862, 5753, 5956, 5918, 6224]",False
+exploratory-0131,exploratory,semiprime,12276657930677944729,64,False,sympy_isprime,composite,0,0,,,,6709,"[10934, 7557, 6848, 6434, 6606, 6709, 6436]",False
+exploratory-0131,exploratory,semiprime,12276657930677944729,64,False,fixed_base_screen,composite,1,0,2,,,6060,"[7556, 6356, 5927, 5985, 6145, 6007, 6060]",False
+exploratory-0131,exploratory,semiprime,12276657930677944729,64,False,miller_grh_rational,composite,1,3951,2,,,6181,"[6779, 6335, 6177, 5937, 6250, 6181, 6072]",False
+heldout-0197,heldout,semiprime,1432449041,31,False,miller_grh_conservative,composite,1,1922,2,,,3105,"[9088, 3178, 3273, 3099, 2993, 3068, 3105]",False
+heldout-0197,heldout,semiprime,1432449041,31,False,fixed_base_screen,composite,1,0,2,,,3265,"[4897, 3577, 3265, 3284, 3199, 3057, 3070]",False
+heldout-0197,heldout,semiprime,1432449041,31,False,sympy_isprime,composite,0,0,,,,4760,"[9751, 5141, 5889, 4760, 4201, 4235, 4247]",False
+heldout-0197,heldout,semiprime,1432449041,31,False,miller_grh_rational,composite,1,927,2,,,3203,"[4426, 3306, 3189, 7813, 3129, 3203, 3007]",False
+heldout-0193,heldout,prime,2358233191,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4513227,"[4665358, 4489262, 4415666, 4513227, 4481546, 4530599, 4520020]",False
+heldout-0193,heldout,prime,2358233191,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2183808,"[2271647, 2179299, 2183808, 2164136, 2256721, 2194908, 2099359]",False
+heldout-0193,heldout,prime,2358233191,32,True,fixed_base_screen,probable_prime,7,0,,,,17458,"[18799, 16693, 17458, 17473, 17507, 17438, 17212]",False
+heldout-0193,heldout,prime,2358233191,32,True,sympy_isprime,prime,0,0,,,,5517,"[7608, 5047, 5685, 5517, 4455, 5790, 4923]",False
+heldout-0259,heldout,random_odd,13971853469204443629,64,False,miller_grh_rational,composite,0,0,,3,,803,"[2624, 1286, 827, 761, 803, 762, 731]",False
+heldout-0259,heldout,random_odd,13971853469204443629,64,False,sympy_isprime,composite,0,0,,,,699,"[1526, 841, 699, 685, 683, 708, 635]",False
+heldout-0259,heldout,random_odd,13971853469204443629,64,False,fixed_base_screen,composite,0,0,,3,,943,"[2268, 1081, 943, 934, 992, 919, 905]",False
+heldout-0259,heldout,random_odd,13971853469204443629,64,False,miller_grh_conservative,composite,0,0,,3,,819,"[1801, 924, 758, 727, 841, 819, 758]",False
+exploratory-0082,exploratory,semiprime,2233620313,32,False,sympy_isprime,composite,0,0,,,,4484,"[11585, 6238, 4674, 4446, 4379, 4484, 4376]",False
+exploratory-0082,exploratory,semiprime,2233620313,32,False,fixed_base_screen,composite,1,0,2,,,3383,"[5891, 3663, 3498, 3339, 3383, 3291, 3326]",False
+exploratory-0082,exploratory,semiprime,2233620313,32,False,miller_grh_rational,composite,1,988,2,,,3375,"[5116, 3623, 3325, 3314, 3706, 3281, 3375]",False
+exploratory-0082,exploratory,semiprime,2233620313,32,False,miller_grh_conservative,composite,1,2048,2,,,3354,"[3662, 3586, 3242, 3218, 3437, 3288, 3354]",False
+exploratory-0045,exploratory,prime,13537231,24,True,sympy_isprime,prime,0,0,,,,3562,"[8730, 4294, 3419, 3562, 3032, 3031, 3625]",False
+exploratory-0045,exploratory,prime,13537231,24,True,fixed_base_screen,probable_prime,7,0,,,,6051,"[7740, 5921, 5928, 6051, 6174, 6208, 5849]",False
+exploratory-0045,exploratory,prime,13537231,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,348396,"[349771, 341771, 341656, 359488, 346937, 348396, 352347]",False
+exploratory-0045,exploratory,prime,13537231,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,727178,"[688843, 689595, 719254, 727178, 763690, 756429, 755555]",False
+exploratory-0037,exploratory,random_odd,50347,16,False,miller_grh_rational,composite,0,0,,11,,912,"[2626, 1034, 912, 923, 836, 849, 801]",False
+exploratory-0037,exploratory,random_odd,50347,16,False,miller_grh_conservative,composite,0,0,,11,,846,"[1832, 924, 840, 803, 819, 905, 846]",False
+exploratory-0037,exploratory,random_odd,50347,16,False,fixed_base_screen,composite,0,0,,11,,1002,"[2411, 1050, 1002, 917, 986, 1024, 987]",False
+exploratory-0037,exploratory,random_odd,50347,16,False,sympy_isprime,composite,0,0,,,,762,"[1567, 850, 762, 669, 681, 778, 676]",False
+exploratory-0021,exploratory,prime,47881,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,202207,"[222295, 205109, 201816, 199419, 198480, 204891, 202207]",False
+exploratory-0021,exploratory,prime,47881,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,97667,"[101827, 98540, 98744, 94692, 95043, 97667, 93885]",False
+exploratory-0021,exploratory,prime,47881,16,True,fixed_base_screen,probable_prime,7,0,,,,4390,"[5104, 4383, 4510, 4272, 4270, 4390, 4475]",False
+exploratory-0021,exploratory,prime,47881,16,True,sympy_isprime,prime,0,0,,,,1322,"[1900, 1492, 1305, 1275, 1345, 1322, 1246]",False
+exploratory-0126,exploratory,semiprime,10704834958649336987,64,False,fixed_base_screen,composite,1,0,2,,,5886,"[14958, 6295, 5886, 5697, 5757, 5926, 5766]",False
+exploratory-0126,exploratory,semiprime,10704834958649336987,64,False,sympy_isprime,composite,0,0,,,,6628,"[11372, 7546, 6580, 6624, 6628, 6988, 6498]",False
+exploratory-0126,exploratory,semiprime,10704834958649336987,64,False,miller_grh_conservative,composite,1,8192,2,,,5799,"[7814, 6068, 5799, 5746, 6106, 5751, 5796]",False
+exploratory-0126,exploratory,semiprime,10704834958649336987,64,False,miller_grh_rational,composite,1,3951,2,,,5830,"[6254, 5789, 5830, 5781, 5876, 5943, 5796]",False
+exploratory-0089,exploratory,random_odd,3092947081,32,False,miller_grh_conservative,composite,0,0,,7,,918,"[2721, 1105, 808, 796, 819, 918, 921]",False
+exploratory-0089,exploratory,random_odd,3092947081,32,False,fixed_base_screen,composite,0,0,,7,,1024,"[2633, 1113, 1002, 993, 987, 1024, 1032]",False
+exploratory-0089,exploratory,random_odd,3092947081,32,False,miller_grh_rational,composite,0,0,,7,,824,"[1652, 808, 891, 786, 856, 824, 818]",False
+exploratory-0089,exploratory,random_odd,3092947081,32,False,sympy_isprime,composite,0,0,,,,747,"[1228, 848, 779, 671, 717, 735, 747]",False
+exploratory-0122,exploratory,prime,15831563110885789853,64,True,fixed_base_screen,probable_prime,7,0,,,,41223,"[48188, 41128, 41310, 41223, 41375, 39550, 39878]",False
+exploratory-0122,exploratory,prime,15831563110885789853,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,45909314,"[47525885, 47346739, 45882823, 46432139, 45837374, 45909314, 45628823]",False
+exploratory-0122,exploratory,prime,15831563110885789853,64,True,sympy_isprime,prime,0,0,,,,46411,"[50422, 48986, 45156, 46411, 48919, 45385, 46228]",False
+exploratory-0122,exploratory,prime,15831563110885789853,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,22276652,"[22912751, 22276652, 22199700, 22451546, 22507483, 21910020, 21979977]",False
+exploratory-0109,exploratory,random_odd,158300405949179,48,False,sympy_isprime,composite,0,0,,,,793,"[2460, 1659, 945, 780, 779, 793, 742]",False
+exploratory-0109,exploratory,random_odd,158300405949179,48,False,miller_grh_conservative,composite,0,0,,13,,958,"[2793, 1875, 958, 866, 965, 898, 873]",False
+exploratory-0109,exploratory,random_odd,158300405949179,48,False,fixed_base_screen,composite,0,0,,13,,1121,"[2198, 2070, 1171, 1078, 1121, 1046, 1036]",False
+exploratory-0109,exploratory,random_odd,158300405949179,48,False,miller_grh_rational,composite,0,0,,13,,988,"[1698, 1785, 988, 975, 974, 995, 909]",False
+exploratory-0018,exploratory,pseudoprime,3474749660383,42,False,sympy_isprime,composite,0,0,,,,15876,"[25782, 17669, 15876, 15819, 16273, 15421, 15171]",False
+exploratory-0018,exploratory,pseudoprime,3474749660383,42,False,miller_grh_conservative,composite,16,3528,17,,,47109,"[53536, 46552, 46860, 47109, 48014, 47486, 45955]",False
+exploratory-0018,exploratory,pseudoprime,3474749660383,42,False,miller_grh_rational,composite,16,1702,17,,,47417,"[49695, 47417, 46588, 47022, 47902, 47972, 46065]",False
+exploratory-0018,exploratory,pseudoprime,3474749660383,42,False,fixed_base_screen,composite,7,0,17,,,22066,"[22292, 22066, 21203, 21677, 24585, 23513, 21202]",False
+heldout-0248,heldout,semiprime,13431287197912257433,64,False,sympy_isprime,composite,0,0,,,,6832,"[15311, 7975, 7161, 6682, 6720, 6832, 6771]",False
+heldout-0248,heldout,semiprime,13431287197912257433,64,False,miller_grh_rational,composite,1,3951,2,,,5988,"[8961, 6510, 5988, 5864, 5746, 6181, 5868]",False
+heldout-0248,heldout,semiprime,13431287197912257433,64,False,fixed_base_screen,composite,1,0,2,,,6083,"[7085, 5969, 6083, 5946, 6007, 6162, 6123]",False
+heldout-0248,heldout,semiprime,13431287197912257433,64,False,miller_grh_conservative,composite,1,8192,2,,,5985,"[6276, 5985, 5952, 5904, 5697, 6060, 6019]",False
+exploratory-0059,exploratory,semiprime,10076153,24,False,miller_grh_conservative,composite,1,1152,2,,,2230,"[7020, 2452, 2230, 2197, 1999, 2368, 2221]",False
+exploratory-0059,exploratory,semiprime,10076153,24,False,miller_grh_rational,composite,1,556,2,,,2255,"[3126, 2515, 2255, 1986, 2033, 2292, 2099]",False
+exploratory-0059,exploratory,semiprime,10076153,24,False,sympy_isprime,composite,0,0,,,,3353,"[7139, 4297, 3353, 3001, 3570, 2900, 3010]",False
+exploratory-0059,exploratory,semiprime,10076153,24,False,fixed_base_screen,composite,1,0,2,,,2220,"[3133, 2315, 2220, 2187, 2125, 2315, 2218]",False
+heldout-0207,heldout,random_odd,4009583945,32,False,sympy_isprime,composite,0,0,,,,762,"[1473, 975, 775, 673, 689, 738, 762]",False
+heldout-0207,heldout,random_odd,4009583945,32,False,miller_grh_rational,composite,0,0,,5,,892,"[1897, 918, 1265, 787, 892, 861, 825]",False
+heldout-0207,heldout,random_odd,4009583945,32,False,fixed_base_screen,composite,0,0,,5,,996,"[1319, 1027, 970, 985, 1067, 984, 996]",False
+heldout-0207,heldout,random_odd,4009583945,32,False,miller_grh_conservative,composite,0,0,,5,,831,"[961, 895, 920, 796, 829, 831, 786]",False
+heldout-0145,heldout,prime,46229,16,True,fixed_base_screen,probable_prime,7,0,,,,4423,"[9837, 4673, 4179, 4087, 4516, 4423, 4423]",False
+heldout-0145,heldout,prime,46229,16,True,sympy_isprime,prime,0,0,,,,1355,"[2217, 1627, 1297, 1241, 1314, 1427, 1355]",False
+heldout-0145,heldout,prime,46229,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,91421,"[92196, 91610, 87955, 87019, 101008, 91421, 90196]",False
+heldout-0145,heldout,prime,46229,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,189933,"[206104, 189933, 185627, 186566, 196686, 190041, 187179]",False
+heldout-0170,heldout,prime,10930573,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,666001,"[722756, 661734, 658559, 666001, 658105, 748903, 681105]",False
+heldout-0170,heldout,prime,10930573,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,322235,"[357349, 320597, 320413, 322235, 319739, 348684, 331610]",False
+heldout-0170,heldout,prime,10930573,24,True,fixed_base_screen,probable_prime,7,0,,,,5806,"[6399, 5898, 5701, 5193, 5657, 6065, 5806]",False
+heldout-0170,heldout,prime,10930573,24,True,sympy_isprime,prime,0,0,,,,3363,"[5902, 3419, 3363, 3151, 3151, 3366, 3093]",False
+heldout-0180,heldout,semiprime,5038261,23,False,miller_grh_conservative,composite,1,1058,2,,,1991,"[5693, 2468, 1898, 1834, 1960, 2210, 1991]",False
+heldout-0180,heldout,semiprime,5038261,23,False,miller_grh_rational,composite,1,511,2,,,2005,"[3898, 2113, 1998, 1979, 1904, 2033, 2005]",False
+heldout-0180,heldout,semiprime,5038261,23,False,fixed_base_screen,composite,1,0,2,,,2098,"[2660, 2231, 2055, 2078, 2121, 2098, 2072]",False
+heldout-0180,heldout,semiprime,5038261,23,False,sympy_isprime,composite,0,0,,,,3217,"[4933, 3530, 3015, 2731, 3233, 3217, 2800]",False
+exploratory-0128,exploratory,semiprime,8280156892121209871,63,False,fixed_base_screen,composite,1,0,2,,,5799,"[12889, 6332, 5679, 5785, 5964, 5799, 5624]",False
+exploratory-0128,exploratory,semiprime,8280156892121209871,63,False,miller_grh_conservative,composite,1,7938,2,,,5648,"[8089, 6106, 5612, 5533, 5648, 5616, 5747]",False
+exploratory-0128,exploratory,semiprime,8280156892121209871,63,False,sympy_isprime,composite,0,0,,,,6624,"[8889, 6961, 6624, 6955, 6539, 6418, 6481]",False
+exploratory-0128,exploratory,semiprime,8280156892121209871,63,False,miller_grh_rational,composite,1,3829,2,,,5729,"[6585, 5948, 5867, 5729, 5538, 5596, 5683]",False
+exploratory-0044,exploratory,random_odd,60297,16,False,sympy_isprime,composite,0,0,,,,676,"[1874, 857, 676, 649, 778, 640, 612]",False
+exploratory-0044,exploratory,random_odd,60297,16,False,miller_grh_rational,composite,0,0,,3,,723,"[2387, 885, 715, 742, 690, 704, 723]",False
+exploratory-0044,exploratory,random_odd,60297,16,False,fixed_base_screen,composite,0,0,,3,,935,"[2267, 1108, 886, 914, 973, 935, 916]",False
+exploratory-0044,exploratory,random_odd,60297,16,False,miller_grh_conservative,composite,0,0,,3,,777,"[1002, 802, 777, 701, 724, 784, 750]",False
+heldout-0221,heldout,semiprime,212233007026903,48,False,fixed_base_screen,composite,1,0,2,,,4625,"[10322, 4835, 4543, 4405, 4307, 5007, 4625]",False
+heldout-0221,heldout,semiprime,212233007026903,48,False,miller_grh_conservative,composite,1,4608,2,,,4511,"[5877, 4747, 4498, 4380, 4274, 4624, 4511]",False
+heldout-0221,heldout,semiprime,212233007026903,48,False,sympy_isprime,composite,0,0,,,,5365,"[7953, 5802, 5174, 5032, 5567, 5365, 4948]",False
+heldout-0221,heldout,semiprime,212233007026903,48,False,miller_grh_rational,composite,1,2223,2,,,4510,"[5489, 4510, 4395, 4361, 5063, 4568, 4449]",False
+heldout-0189,heldout,prime,2714660063,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2316418,"[2316418, 2326506, 2276991, 2410095, 2314571, 2313416, 2318525]",False
+heldout-0189,heldout,prime,2714660063,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4796121,"[4796121, 4791752, 4754099, 4830242, 4985997, 5371807, 4786707]",False
+heldout-0189,heldout,prime,2714660063,32,True,fixed_base_screen,probable_prime,7,0,,,,17366,"[18257, 17307, 16876, 17033, 19516, 17366, 17383]",False
+heldout-0189,heldout,prime,2714660063,32,True,sympy_isprime,prime,0,0,,,,5420,"[7853, 5871, 5420, 5895, 4688, 5395, 5175]",False
+exploratory-0030,exploratory,semiprime,32041,15,False,sympy_isprime,composite,0,0,,,,1183,"[3263, 1536, 1197, 1183, 1168, 1154, 1122]",False
+exploratory-0030,exploratory,semiprime,32041,15,False,fixed_base_screen,composite,0,0,,179,,1182,"[4388, 1288, 1180, 1182, 1156, 1216, 1154]",False
+exploratory-0030,exploratory,semiprime,32041,15,False,miller_grh_rational,composite,0,0,,179,,1021,"[2643, 1281, 1047, 966, 1017, 976, 1021]",False
+exploratory-0030,exploratory,semiprime,32041,15,False,miller_grh_conservative,composite,0,0,,179,,1007,"[1303, 1007, 1024, 971, 1041, 1003, 936]",False
+exploratory-0085,exploratory,random_odd,3735772297,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4671254,"[4645964, 4671254, 4695800, 4670643, 4663106, 4840160, 4754326]",False
+exploratory-0085,exploratory,random_odd,3735772297,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2278136,"[2202907, 2278136, 2313013, 2306819, 2241449, 2224633, 2284149]",False
+exploratory-0085,exploratory,random_odd,3735772297,32,True,fixed_base_screen,probable_prime,7,0,,,,17347,"[17347, 17727, 17246, 18318, 17212, 17267, 18115]",False
+exploratory-0085,exploratory,random_odd,3735772297,32,True,sympy_isprime,prime,0,0,,,,6083,"[7582, 6727, 6475, 5950, 5579, 5461, 6083]",False
+heldout-0244,heldout,prime,17650821584337397081,64,True,sympy_isprime,prime,0,0,,,,48552,"[60591, 49273, 46968, 48552, 44693, 53030, 48384]",False
+heldout-0244,heldout,prime,17650821584337397081,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,47568855,"[49478443, 47702348, 46910760, 47244828, 47568855, 47429253, 47858354]",False
+heldout-0244,heldout,prime,17650821584337397081,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,22620129,"[23279811, 22517656, 23168637, 22245413, 23131956, 22360752, 22620129]",False
+heldout-0244,heldout,prime,17650821584337397081,64,True,fixed_base_screen,probable_prime,7,0,,,,40938,"[42534, 40613, 41688, 40771, 41528, 40938, 40387]",False
+heldout-0141,heldout,prime,50767,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,90276,"[102383, 90276, 88020, 87535, 92800, 91412, 89395]",False
+heldout-0141,heldout,prime,50767,16,True,sympy_isprime,prime,0,0,,,,1370,"[25558, 1826, 1399, 1251, 1178, 1370, 1291]",False
+heldout-0141,heldout,prime,50767,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,183393,"[192734, 184042, 183393, 185188, 179732, 182319, 181427]",False
+heldout-0141,heldout,prime,50767,16,True,fixed_base_screen,probable_prime,7,0,,,,4065,"[4893, 4065, 3945, 4253, 4025, 3873, 4153]",False
+exploratory-0075,exploratory,prime,2351939747,32,True,sympy_isprime,prime,0,0,,,,5496,"[12849, 6745, 5562, 5050, 5496, 5460, 5473]",False
+exploratory-0075,exploratory,prime,2351939747,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4373261,"[4355378, 4421830, 4310456, 4318339, 4481091, 4406057, 4373261]",False
+exploratory-0075,exploratory,prime,2351939747,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2073628,"[2133428, 2070201, 2066672, 2073628, 2070866, 2455381, 2181012]",False
+exploratory-0075,exploratory,prime,2351939747,32,True,fixed_base_screen,probable_prime,7,0,,,,16713,"[16791, 18877, 16873, 15379, 15949, 16150, 16713]",False
+heldout-0204,heldout,semiprime,2228887543,32,False,fixed_base_screen,composite,1,0,2,,,3349,"[8120, 3753, 3517, 3349, 3237, 3263, 3221]",False
+heldout-0204,heldout,semiprime,2228887543,32,False,miller_grh_rational,composite,1,988,2,,,3385,"[5931, 3529, 3403, 3324, 3178, 3208, 3385]",False
+heldout-0204,heldout,semiprime,2228887543,32,False,sympy_isprime,composite,0,0,,,,4663,"[7719, 5453, 4663, 4397, 6270, 4454, 4269]",False
+heldout-0204,heldout,semiprime,2228887543,32,False,miller_grh_conservative,composite,1,2048,2,,,3246,"[4005, 3246, 3242, 3336, 3151, 3397, 3217]",False
+exploratory-0076,exploratory,prime,3424086247,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2332632,"[2332632, 2408910, 2324613, 2321601, 2330766, 2349607, 2348787]",False
+exploratory-0076,exploratory,prime,3424086247,32,True,sympy_isprime,prime,0,0,,,,5546,"[7931, 5986, 5729, 5508, 4935, 5546, 5023]",False
+exploratory-0076,exploratory,prime,3424086247,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4918551,"[4871670, 4855072, 4932783, 4926865, 4930898, 4918551, 4888845]",False
+exploratory-0076,exploratory,prime,3424086247,32,True,fixed_base_screen,probable_prime,7,0,,,,18406,"[19497, 16123, 18406, 17356, 17576, 18931, 20289]",False
+heldout-0242,heldout,prime,18151736991243083537,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,23360447,"[23751815, 23195547, 23111155, 23360447, 23017534, 23853814, 23668578]",False
+heldout-0242,heldout,prime,18151736991243083537,64,True,fixed_base_screen,probable_prime,7,0,,,,42996,"[43044, 41938, 42996, 43646, 43846, 42379, 42682]",False
+heldout-0242,heldout,prime,18151736991243083537,64,True,sympy_isprime,prime,0,0,,,,46812,"[50806, 46584, 50983, 46812, 48830, 45970, 45297]",False
+heldout-0242,heldout,prime,18151736991243083537,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,49239840,"[49998613, 48790369, 49239840, 49494683, 48274724, 48285824, 50020691]",False
+exploratory-0055,exploratory,semiprime,4954517,23,False,miller_grh_conservative,composite,1,1058,2,,,2235,"[6638, 2439, 1995, 2235, 2379, 2152, 2064]",False
+exploratory-0055,exploratory,semiprime,4954517,23,False,miller_grh_rational,composite,1,511,2,,,2114,"[4031, 2884, 2093, 2066, 2114, 2187, 2006]",False
+exploratory-0055,exploratory,semiprime,4954517,23,False,sympy_isprime,composite,0,0,,,,3061,"[12435, 4700, 3388, 3061, 3020, 3009, 3052]",False
+exploratory-0055,exploratory,semiprime,4954517,23,False,fixed_base_screen,composite,1,0,2,,,2119,"[3678, 2412, 2078, 2035, 2119, 2105, 2144]",False
+heldout-0182,heldout,random_odd,11165959,24,False,miller_grh_rational,composite,0,0,,7,,857,"[3255, 888, 889, 802, 760, 857, 800]",False
+heldout-0182,heldout,random_odd,11165959,24,False,fixed_base_screen,composite,0,0,,7,,1015,"[2672, 1074, 1077, 1015, 960, 991, 891]",False
+heldout-0182,heldout,random_odd,11165959,24,False,sympy_isprime,composite,0,0,,,,815,"[1505, 831, 1238, 815, 765, 724, 681]",False
+heldout-0182,heldout,random_odd,11165959,24,False,miller_grh_conservative,composite,0,0,,7,,843,"[1121, 1024, 881, 782, 771, 789, 843]",False
+exploratory-0023,exploratory,prime,56821,16,True,sympy_isprime,prime,0,0,,,,1412,"[3659, 1811, 1416, 1373, 1244, 1412, 1370]",False
+exploratory-0023,exploratory,prime,56821,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,230650,"[242299, 235973, 230650, 230496, 231158, 230470, 226664]",False
+exploratory-0023,exploratory,prime,56821,16,True,fixed_base_screen,probable_prime,7,0,,,,4934,"[5782, 4963, 4934, 4805, 4771, 4938, 4862]",False
+exploratory-0023,exploratory,prime,56821,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,110108,"[115230, 110108, 108977, 109616, 111074, 113911, 105886]",False
+exploratory-0012,exploratory,edge,1681,11,False,miller_grh_conservative,composite,0,0,,41,,1010,"[3170, 1195, 974, 959, 1010, 957, 1066]",False
+exploratory-0012,exploratory,edge,1681,11,False,fixed_base_screen,composite,0,0,,41,,1160,"[2841, 1254, 1164, 1106, 1126, 1160, 1099]",False
+exploratory-0012,exploratory,edge,1681,11,False,sympy_isprime,composite,0,0,,,,812,"[1544, 925, 812, 755, 852, 806, 791]",False
+exploratory-0012,exploratory,edge,1681,11,False,miller_grh_rational,composite,0,0,,41,,1042,"[1384, 1104, 1042, 1014, 1013, 1092, 985]",False
+heldout-0249,heldout,semiprime,14414329066016424539,64,False,miller_grh_conservative,composite,1,8192,2,,,6115,"[12183, 6170, 6115, 5956, 6210, 6044, 6099]",False
+heldout-0249,heldout,semiprime,14414329066016424539,64,False,sympy_isprime,composite,0,0,,,,7016,"[12025, 8067, 7219, 6840, 6627, 6869, 7016]",False
+heldout-0249,heldout,semiprime,14414329066016424539,64,False,miller_grh_rational,composite,1,3951,2,,,6361,"[10082, 6296, 6442, 6094, 6334, 6385, 6361]",False
+heldout-0249,heldout,semiprime,14414329066016424539,64,False,fixed_base_screen,composite,1,0,2,,,6234,"[6958, 6476, 6227, 6175, 6234, 6397, 6180]",False
+exploratory-0015,exploratory,pseudoprime,25326001,25,False,sympy_isprime,composite,0,0,,,,3794,"[10007, 5039, 3573, 6116, 3132, 3794, 3132]",False
+exploratory-0015,exploratory,pseudoprime,25326001,25,False,miller_grh_conservative,composite,6,1250,7,,,4737,"[7379, 4818, 4654, 4409, 4947, 4722, 4737]",False
+exploratory-0015,exploratory,pseudoprime,25326001,25,False,miller_grh_rational,composite,6,603,7,,,4838,"[5241, 4838, 4771, 4511, 4754, 5141, 5011]",False
+exploratory-0015,exploratory,pseudoprime,25326001,25,False,fixed_base_screen,composite,4,0,7,,,4018,"[4399, 3885, 3685, 3770, 4653, 4018, 4367]",False
+exploratory-0049,exploratory,prime,9113051,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,666527,"[704011, 663855, 651126, 661422, 689663, 666527, 702198]",False
+exploratory-0049,exploratory,prime,9113051,24,True,fixed_base_screen,probable_prime,7,0,,,,5603,"[6246, 5804, 5500, 5090, 5896, 5513, 5603]",False
+exploratory-0049,exploratory,prime,9113051,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,325010,"[325010, 321710, 318879, 319600, 331438, 335339, 326959]",False
+exploratory-0049,exploratory,prime,9113051,24,True,sympy_isprime,prime,0,0,,,,3008,"[5367, 3832, 3008, 2873, 3073, 2889, 2911]",False
+heldout-0217,heldout,prime,262833194418787,48,True,fixed_base_screen,probable_prime,7,0,,,,23018,"[30668, 22997, 23714, 23018, 22662, 22946, 23525]",False
+heldout-0217,heldout,prime,262833194418787,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,14184907,"[14065323, 14184907, 14448888, 14446123, 13805232, 14077556, 14337480]",False
+heldout-0217,heldout,prime,262833194418787,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,6819878,"[6767023, 6700029, 6984437, 6955468, 6750838, 6819878, 6832555]",False
+heldout-0217,heldout,prime,262833194418787,48,True,sympy_isprime,prime,0,0,,,,20247,"[23334, 21291, 20701, 20247, 19828, 20169, 19990]",False
+exploratory-0060,exploratory,semiprime,8982641,24,False,miller_grh_rational,composite,1,556,2,,,2186,"[5985, 2203, 2175, 2010, 2186, 2195, 2178]",False
+exploratory-0060,exploratory,semiprime,8982641,24,False,fixed_base_screen,composite,1,0,2,,,2460,"[4696, 2541, 2460, 2153, 2654, 2218, 2189]",False
+exploratory-0060,exploratory,semiprime,8982641,24,False,sympy_isprime,composite,0,0,,,,3273,"[28209, 4193, 3485, 3273, 3220, 3035, 2959]",False
+exploratory-0060,exploratory,semiprime,8982641,24,False,miller_grh_conservative,composite,1,1152,2,,,2170,"[3030, 2563, 2170, 2150, 2155, 2113, 2425]",False
+heldout-0213,heldout,prime,161600184434009,48,True,sympy_isprime,prime,0,0,,,,24514,"[33494, 26160, 24514, 23844, 25629, 23814, 24321]",False
+heldout-0213,heldout,prime,161600184434009,48,True,fixed_base_screen,probable_prime,7,0,,,,26649,"[30902, 26649, 25843, 27117, 25955, 30206, 26395]",False
+heldout-0213,heldout,prime,161600184434009,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,16602088,"[17404227, 16602088, 16423624, 16694087, 16887022, 16600047, 16448957]",False
+heldout-0213,heldout,prime,161600184434009,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,7991725,"[8172943, 7798419, 7977474, 7991725, 8118790, 8123915, 7813361]",False
+heldout-0173,heldout,semiprime,10661017,24,False,miller_grh_rational,composite,1,556,2,,,2112,"[5483, 2367, 2211, 1961, 1966, 2112, 1994]",False
+heldout-0173,heldout,semiprime,10661017,24,False,sympy_isprime,composite,0,0,,,,2945,"[8973, 4122, 3212, 2945, 2867, 2923, 2882]",False
+heldout-0173,heldout,semiprime,10661017,24,False,miller_grh_conservative,composite,1,1152,2,,,2029,"[3038, 2290, 2029, 2026, 1959, 2046, 1945]",False
+heldout-0173,heldout,semiprime,10661017,24,False,fixed_base_screen,composite,1,0,2,,,2067,"[2696, 2187, 2206, 2067, 2065, 2032, 1941]",False
+heldout-0257,heldout,random_odd,13905454927823407067,64,False,miller_grh_rational,composite,0,0,,7,,851,"[2651, 890, 851, 816, 866, 806, 850]",False
+heldout-0257,heldout,random_odd,13905454927823407067,64,False,sympy_isprime,composite,0,0,,,,743,"[1969, 870, 837, 735, 743, 657, 643]",False
+heldout-0257,heldout,random_odd,13905454927823407067,64,False,fixed_base_screen,composite,0,0,,7,,1014,"[2492, 1014, 1060, 1005, 1019, 974, 940]",False
+heldout-0257,heldout,random_odd,13905454927823407067,64,False,miller_grh_conservative,composite,0,0,,7,,913,"[1957, 967, 837, 779, 921, 913, 769]",False
+heldout-0210,heldout,random_odd,3167909749,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4955066,"[4882360, 4987471, 4997739, 4955066, 4940336, 4958742, 4928195]",False
+heldout-0210,heldout,random_odd,3167909749,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2377391,"[2289756, 2375234, 2392003, 2377391, 2388908, 2387463, 2342046]",False
+heldout-0210,heldout,random_odd,3167909749,32,True,sympy_isprime,prime,0,0,,,,5681,"[7608, 6341, 5895, 5681, 4795, 5557, 5150]",False
+heldout-0210,heldout,random_odd,3167909749,32,True,fixed_base_screen,probable_prime,7,0,,,,17604,"[17604, 17947, 17148, 17206, 17694, 17745, 17331]",False
+exploratory-0105,exploratory,semiprime,235278584169781,48,False,miller_grh_conservative,composite,1,4608,2,,,4547,"[10804, 4726, 4605, 4423, 4450, 4449, 4547]",False
+exploratory-0105,exploratory,semiprime,235278584169781,48,False,miller_grh_rational,composite,1,2223,2,,,4527,"[5723, 4992, 4527, 4550, 4443, 4481, 4413]",False
+exploratory-0105,exploratory,semiprime,235278584169781,48,False,sympy_isprime,composite,0,0,,,,5094,"[7865, 6142, 5286, 5014, 5075, 5094, 4989]",False
+exploratory-0105,exploratory,semiprime,235278584169781,48,False,fixed_base_screen,composite,1,0,2,,,4623,"[5580, 4722, 4623, 4640, 4422, 4541, 4485]",False
+heldout-0236,heldout,random_odd,199864250861531,48,False,miller_grh_rational,composite,1,2223,2,,,4280,"[9794, 4179, 4281, 4291, 4280, 4199, 4155]",False
+heldout-0236,heldout,random_odd,199864250861531,48,False,miller_grh_conservative,composite,1,4608,2,,,4255,"[5113, 4429, 4255, 4159, 4289, 4165, 4120]",False
+heldout-0236,heldout,random_odd,199864250861531,48,False,fixed_base_screen,composite,1,0,2,,,4261,"[4917, 4413, 4261, 4192, 4262, 4169, 4138]",False
+heldout-0236,heldout,random_odd,199864250861531,48,False,sympy_isprime,composite,0,0,,,,871,"[1279, 974, 828, 851, 887, 826, 871]",False
+exploratory-0067,exploratory,random_odd,9426233,24,False,miller_grh_conservative,composite,1,1152,2,,,2077,"[6032, 2316, 2004, 2129, 2077, 1973, 2004]",False
+exploratory-0067,exploratory,random_odd,9426233,24,False,miller_grh_rational,composite,1,556,2,,,2173,"[3391, 2391, 2249, 2090, 2039, 2059, 2173]",False
+exploratory-0067,exploratory,random_odd,9426233,24,False,fixed_base_screen,composite,1,0,2,,,2269,"[2656, 2538, 2308, 2130, 2027, 2062, 2269]",False
+exploratory-0067,exploratory,random_odd,9426233,24,False,sympy_isprime,composite,0,0,,,,3003,"[5806, 4056, 3347, 2991, 2883, 2937, 3003]",False
+heldout-0209,heldout,random_odd,4053460979,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,5233821,"[5281320, 5175707, 5211951, 5236142, 5233821, 5375426, 5224770]",False
+heldout-0209,heldout,random_odd,4053460979,32,True,sympy_isprime,prime,0,0,,,,5540,"[7800, 6264, 5733, 5540, 5492, 5186, 4655]",False
+heldout-0209,heldout,random_odd,4053460979,32,True,fixed_base_screen,probable_prime,7,0,,,,18839,"[20027, 19036, 18583, 18823, 18709, 18839, 19714]",False
+heldout-0209,heldout,random_odd,4053460979,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2512518,"[2498217, 2541398, 2489240, 2582824, 2512518, 2550439, 2507554]",False
+exploratory-0009,exploratory,edge,49,6,False,miller_grh_rational,composite,0,0,,7,,776,"[3189, 807, 779, 775, 776, 724, 745]",False
+exploratory-0009,exploratory,edge,49,6,False,sympy_isprime,composite,0,0,,,,707,"[1963, 995, 735, 707, 665, 617, 670]",False
+exploratory-0009,exploratory,edge,49,6,False,miller_grh_conservative,composite,0,0,,7,,807,"[2425, 1189, 772, 849, 770, 807, 722]",False
+exploratory-0009,exploratory,edge,49,6,False,fixed_base_screen,composite,0,0,,7,,974,"[2727, 1095, 974, 974, 1002, 883, 894]",False
+heldout-0229,heldout,random_odd,154842331025305,48,False,sympy_isprime,composite,0,0,,,,710,"[1929, 950, 707, 693, 679, 710, 729]",False
+heldout-0229,heldout,random_odd,154842331025305,48,False,fixed_base_screen,composite,0,0,,5,,937,"[2557, 1009, 922, 932, 879, 937, 948]",False
+heldout-0229,heldout,random_odd,154842331025305,48,False,miller_grh_rational,composite,0,0,,5,,852,"[2002, 960, 852, 755, 775, 927, 834]",False
+heldout-0229,heldout,random_odd,154842331025305,48,False,miller_grh_conservative,composite,0,0,,5,,793,"[1738, 760, 782, 839, 751, 827, 793]",False
+exploratory-0098,exploratory,prime,186248550676589,48,True,fixed_base_screen,probable_prime,7,0,,,,26884,"[32429, 28394, 27156, 26732, 26300, 26884, 26737]",False
+exploratory-0098,exploratory,prime,186248550676589,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,16640350,"[17153104, 17322699, 16560438, 16541862, 16640350, 16805368, 16579082]",False
+exploratory-0098,exploratory,prime,186248550676589,48,True,sympy_isprime,prime,0,0,,,,24130,"[35635, 26597, 25479, 23759, 24130, 23468, 23974]",False
+exploratory-0098,exploratory,prime,186248550676589,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,8091605,"[8235939, 8244402, 8155830, 7951553, 8091605, 8014000, 7985960]",False
+heldout-0150,heldout,semiprime,23393,15,False,miller_grh_conservative,composite,1,450,2,,,1954,"[5898, 2593, 1954, 1910, 1894, 1912, 2003]",False
+heldout-0150,heldout,semiprime,23393,15,False,sympy_isprime,composite,0,0,,,,1160,"[3051, 1479, 1198, 1154, 1160, 1145, 1151]",False
+heldout-0150,heldout,semiprime,23393,15,False,fixed_base_screen,composite,1,0,2,,,1991,"[4067, 3628, 2031, 1991, 1948, 1897, 1979]",False
+heldout-0150,heldout,semiprime,23393,15,False,miller_grh_rational,composite,1,218,2,,,1936,"[4616, 2059, 1936, 2007, 1849, 1829, 1870]",False
+exploratory-0123,exploratory,prime,9991238380032344339,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,49249081,"[49983476, 49761997, 49171670, 49154682, 49249081, 50071061, 49222465]",False
+exploratory-0123,exploratory,prime,9991238380032344339,64,True,sympy_isprime,prime,0,0,,,,49548,"[52542, 50278, 48188, 49581, 49548, 47431, 47829]",False
+exploratory-0123,exploratory,prime,9991238380032344339,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,23937402,"[23817346, 23988500, 23937402, 24404992, 23878208, 23910259, 24071022]",False
+exploratory-0123,exploratory,prime,9991238380032344339,64,True,fixed_base_screen,probable_prime,7,0,,,,43226,"[42919, 43668, 41890, 43872, 41156, 45525, 43226]",False
+heldout-0142,heldout,prime,41617,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,182379,"[201211, 186658, 182258, 182379, 180596, 186274, 180774]",False
+heldout-0142,heldout,prime,41617,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,85450,"[90129, 88151, 85572, 85328, 85370, 85450, 84338]",False
+heldout-0142,heldout,prime,41617,16,True,sympy_isprime,prime,0,0,,,,1244,"[2301, 1679, 1361, 1212, 1244, 1225, 1132]",False
+heldout-0142,heldout,prime,41617,16,True,fixed_base_screen,probable_prime,7,0,,,,3966,"[5130, 4534, 4134, 3895, 3966, 3869, 3894]",False
+heldout-0163,heldout,random_odd,47031,16,False,sympy_isprime,composite,0,0,,,,615,"[2047, 941, 587, 615, 596, 588, 759]",False
+heldout-0163,heldout,random_odd,47031,16,False,miller_grh_conservative,composite,0,0,,3,,716,"[2438, 852, 712, 687, 680, 738, 716]",False
+heldout-0163,heldout,random_odd,47031,16,False,miller_grh_rational,composite,0,0,,3,,781,"[1815, 722, 794, 776, 729, 781, 841]",False
+heldout-0163,heldout,random_odd,47031,16,False,fixed_base_screen,composite,0,0,,3,,935,"[2219, 1210, 935, 824, 829, 1147, 890]",False
+exploratory-0017,exploratory,pseudoprime,2152302898747,41,False,sympy_isprime,composite,0,0,,,,13008,"[30483, 14654, 13299, 13008, 12809, 12064, 12403]",False
+exploratory-0017,exploratory,pseudoprime,2152302898747,41,False,fixed_base_screen,composite,6,0,13,,,19286,"[22017, 19786, 19207, 19286, 20114, 18832, 18609]",False
+exploratory-0017,exploratory,pseudoprime,2152302898747,41,False,miller_grh_rational,composite,12,1622,13,,,37634,"[38462, 37154, 38358, 37634, 38292, 35554, 35735]",False
+exploratory-0017,exploratory,pseudoprime,2152302898747,41,False,miller_grh_conservative,composite,12,3362,13,,,37299,"[36790, 36632, 37299, 38722, 38254, 37380, 35552]",False
+exploratory-0004,exploratory,edge,2,2,True,fixed_base_screen,prime,0,0,,,,804,"[2306, 961, 868, 770, 804, 801, 759]",False
+exploratory-0004,exploratory,edge,2,2,True,miller_grh_rational,prime,0,0,,,,638,"[1700, 766, 575, 677, 638, 604, 627]",False
+exploratory-0004,exploratory,edge,2,2,True,miller_grh_conservative,prime,0,0,,,,624,"[1393, 716, 612, 671, 584, 624, 580]",False
+exploratory-0004,exploratory,edge,2,2,True,sympy_isprime,prime,0,0,,,,613,"[1234, 598, 616, 613, 569, 565, 674]",False
+exploratory-0137,exploratory,random_odd,12515844922018702355,64,False,sympy_isprime,composite,0,0,,,,718,"[2025, 856, 718, 752, 664, 650, 604]",False
+exploratory-0137,exploratory,random_odd,12515844922018702355,64,False,miller_grh_conservative,composite,0,0,,5,,832,"[2383, 864, 859, 821, 809, 735, 832]",False
+exploratory-0137,exploratory,random_odd,12515844922018702355,64,False,fixed_base_screen,composite,0,0,,5,,975,"[2038, 975, 999, 1009, 939, 874, 873]",False
+exploratory-0137,exploratory,random_odd,12515844922018702355,64,False,miller_grh_rational,composite,0,0,,5,,810,"[1013, 810, 861, 764, 782, 890, 769]",False
+heldout-0202,heldout,semiprime,1685438369,31,False,miller_grh_rational,composite,1,927,2,,,3284,"[8971, 3559, 3250, 3259, 3290, 3284, 3191]",False
+heldout-0202,heldout,semiprime,1685438369,31,False,sympy_isprime,composite,0,0,,,,4757,"[8972, 5759, 5120, 4708, 4407, 4757, 4358]",False
+heldout-0202,heldout,semiprime,1685438369,31,False,miller_grh_conservative,composite,1,1922,2,,,3432,"[4607, 3496, 3338, 3432, 3461, 3197, 3333]",False
+heldout-0202,heldout,semiprime,1685438369,31,False,fixed_base_screen,composite,1,0,2,,,3382,"[3940, 3548, 3382, 3318, 3408, 3333, 3320]",False
+exploratory-0104,exploratory,semiprime,108671318356019,47,False,miller_grh_rational,composite,1,2131,2,,,4192,"[9977, 4410, 4105, 4192, 4221, 4171, 4144]",False
+exploratory-0104,exploratory,semiprime,108671318356019,47,False,fixed_base_screen,composite,1,0,2,,,4225,"[5292, 4538, 4251, 4222, 4225, 4155, 4150]",False
+exploratory-0104,exploratory,semiprime,108671318356019,47,False,sympy_isprime,composite,0,0,,,,4844,"[6713, 5552, 4787, 4844, 4703, 4891, 4653]",False
+exploratory-0104,exploratory,semiprime,108671318356019,47,False,miller_grh_conservative,composite,1,4418,2,,,4210,"[4782, 4306, 4287, 4210, 4180, 4155, 4091]",False
+exploratory-0034,exploratory,semiprime,26671,15,False,miller_grh_rational,composite,1,218,2,,,1623,"[5540, 2002, 1606, 1624, 1579, 1623, 1558]",False
+exploratory-0034,exploratory,semiprime,26671,15,False,miller_grh_conservative,composite,1,450,2,,,1609,"[3547, 1800, 1589, 1567, 1522, 1609, 1693]",False
+exploratory-0034,exploratory,semiprime,26671,15,False,sympy_isprime,composite,0,0,,,,1170,"[1816, 1279, 1144, 1170, 1174, 1121, 1121]",False
+exploratory-0034,exploratory,semiprime,26671,15,False,fixed_base_screen,composite,1,0,2,,,1733,"[2302, 1735, 1733, 1665, 1654, 1658, 1789]",False
+exploratory-0058,exploratory,semiprime,10909883,24,False,fixed_base_screen,composite,1,0,2,,,2057,"[4902, 4043, 2057, 1894, 2070, 1943, 2014]",False
+exploratory-0058,exploratory,semiprime,10909883,24,False,miller_grh_rational,composite,1,556,2,,,2040,"[3922, 2136, 1893, 2040, 2080, 2011, 1891]",False
+exploratory-0058,exploratory,semiprime,10909883,24,False,sympy_isprime,composite,0,0,,,,3094,"[6111, 3862, 3329, 3030, 2953, 3094, 2900]",False
+exploratory-0058,exploratory,semiprime,10909883,24,False,miller_grh_conservative,composite,1,1152,2,,,1995,"[2458, 2064, 1935, 1911, 2376, 1848, 1995]",False
+exploratory-0108,exploratory,semiprime,148007772234671,48,False,miller_grh_rational,composite,1,2223,2,,,4375,"[10062, 5984, 4410, 4329, 4203, 4375, 4350]",False
+exploratory-0108,exploratory,semiprime,148007772234671,48,False,fixed_base_screen,composite,1,0,2,,,4421,"[5709, 4597, 4714, 4391, 4346, 4377, 4421]",False
+exploratory-0108,exploratory,semiprime,148007772234671,48,False,miller_grh_conservative,composite,1,4608,2,,,4356,"[4955, 4702, 4342, 4356, 4271, 4323, 4489]",False
+exploratory-0108,exploratory,semiprime,148007772234671,48,False,sympy_isprime,composite,0,0,,,,5010,"[7378, 5537, 4974, 5031, 4903, 4982, 5010]",False
+exploratory-0100,exploratory,prime,271763213235497,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,14869916,"[14811466, 14985940, 14814430, 14869916, 14855605, 14886098, 14956014]",False
+exploratory-0100,exploratory,prime,271763213235497,48,True,sympy_isprime,prime,0,0,,,,22612,"[23646, 22612, 21986, 21636, 21344, 26746, 22968]",False
+exploratory-0100,exploratory,prime,271763213235497,48,True,fixed_base_screen,probable_prime,7,0,,,,23411,"[24358, 23411, 23200, 23160, 23189, 25856, 23836]",False
+exploratory-0100,exploratory,prime,271763213235497,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,7164356,"[7164356, 7247404, 7163522, 7118282, 7160971, 7252070, 7246075]",False
+exploratory-0048,exploratory,prime,15001403,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,326255,"[337029, 323647, 326255, 328435, 315678, 318344, 333769]",False
+exploratory-0048,exploratory,prime,15001403,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,675317,"[675317, 682901, 677591, 661375, 657466, 660726, 692146]",False
+exploratory-0048,exploratory,prime,15001403,24,True,sympy_isprime,prime,0,0,,,,3026,"[6797, 4518, 3697, 3026, 2689, 2749, 2736]",False
+exploratory-0048,exploratory,prime,15001403,24,True,fixed_base_screen,probable_prime,7,0,,,,5526,"[6336, 6073, 5484, 5522, 5526, 5467, 5574]",False
+heldout-0234,heldout,random_odd,164093556419559,48,False,fixed_base_screen,composite,0,0,,3,,916,"[3001, 1105, 878, 873, 896, 916, 947]",False
+heldout-0234,heldout,random_odd,164093556419559,48,False,sympy_isprime,composite,0,0,,,,697,"[1875, 822, 737, 665, 683, 655, 697]",False
+heldout-0234,heldout,random_odd,164093556419559,48,False,miller_grh_rational,composite,0,0,,3,,812,"[2197, 947, 723, 831, 812, 755, 705]",False
+heldout-0234,heldout,random_odd,164093556419559,48,False,miller_grh_conservative,composite,0,0,,3,,820,"[1858, 820, 830, 800, 810, 883, 737]",False
+heldout-0227,heldout,semiprime,149099338405513,48,False,miller_grh_rational,composite,1,2223,2,,,4732,"[10812, 5107, 4708, 4641, 4937, 4732, 4685]",False
+heldout-0227,heldout,semiprime,149099338405513,48,False,miller_grh_conservative,composite,1,4608,2,,,4670,"[5860, 4881, 4599, 4741, 4670, 4627, 4653]",False
+heldout-0227,heldout,semiprime,149099338405513,48,False,fixed_base_screen,composite,1,0,2,,,4658,"[5698, 4862, 4755, 4658, 4589, 4648, 4554]",False
+heldout-0227,heldout,semiprime,149099338405513,48,False,sympy_isprime,composite,0,0,,,,5302,"[7943, 6158, 5393, 5137, 5302, 5275, 5229]",False
+heldout-0158,heldout,random_odd,40397,16,False,miller_grh_rational,composite,0,0,,7,,777,"[2329, 777, 814, 769, 788, 734, 753]",False
+heldout-0158,heldout,random_odd,40397,16,False,miller_grh_conservative,composite,0,0,,7,,776,"[1921, 1016, 852, 739, 720, 776, 765]",False
+heldout-0158,heldout,random_odd,40397,16,False,fixed_base_screen,composite,0,0,,7,,978,"[2158, 1004, 957, 939, 906, 984, 978]",False
+heldout-0158,heldout,random_odd,40397,16,False,sympy_isprime,composite,0,0,,,,681,"[1241, 748, 829, 678, 663, 633, 681]",False
+exploratory-0010,exploratory,edge,97,7,True,fixed_base_screen,probable_prime,7,0,,,,3026,"[8541, 3237, 3038, 3026, 2953, 2842, 2936]",False
+exploratory-0010,exploratory,edge,97,7,True,sympy_isprime,prime,0,0,,,,874,"[1377, 1012, 884, 819, 814, 874, 867]",False
+exploratory-0010,exploratory,edge,97,7,True,miller_grh_conservative,prime_under_grh,94,95,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,18410,"[20318, 18794, 18674, 18410, 18006, 17893, 17754]",False
+exploratory-0010,exploratory,edge,97,7,True,miller_grh_rational,prime_under_grh,47,48,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,10251,"[10380, 10302, 10251, 10289, 10197, 9788, 9823]",False
+exploratory-0050,exploratory,prime,13943603,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,623344,"[644228, 603696, 654118, 623344, 612855, 629717, 611867]",False
+exploratory-0050,exploratory,prime,13943603,24,True,sympy_isprime,prime,0,0,,,,3000,"[5581, 4198, 3086, 2827, 3000, 2782, 2621]",False
+exploratory-0050,exploratory,prime,13943603,24,True,fixed_base_screen,probable_prime,7,0,,,,5350,"[6415, 5350, 5332, 5482, 5254, 5306, 5357]",False
+exploratory-0050,exploratory,prime,13943603,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,300139,"[316350, 300139, 296438, 293820, 306368, 298719, 305202]",False
+heldout-0186,heldout,random_odd,11614963,24,True,fixed_base_screen,probable_prime,7,0,,,,5563,"[10555, 6009, 5479, 5122, 5712, 5563, 5440]",False
+heldout-0186,heldout,random_odd,11614963,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,324594,"[324594, 329880, 318508, 318082, 332202, 333905, 319119]",False
+heldout-0186,heldout,random_odd,11614963,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,674681,"[690643, 685203, 674681, 683278, 662734, 667516, 663463]",False
+heldout-0186,heldout,random_odd,11614963,24,True,sympy_isprime,prime,0,0,,,,2970,"[4745, 3380, 2948, 2970, 2827, 2816, 2991]",False
+exploratory-0140,exploratory,random_odd,18174803475414838263,64,False,sympy_isprime,composite,0,0,,,,690,"[1914, 856, 720, 664, 672, 690, 580]",False
+exploratory-0140,exploratory,random_odd,18174803475414838263,64,False,fixed_base_screen,composite,0,0,,3,,951,"[2621, 1017, 951, 967, 879, 918, 857]",False
+exploratory-0140,exploratory,random_odd,18174803475414838263,64,False,miller_grh_conservative,composite,0,0,,3,,740,"[1770, 829, 887, 726, 724, 740, 701]",False
+exploratory-0140,exploratory,random_odd,18174803475414838263,64,False,miller_grh_rational,composite,0,0,,3,,763,"[913, 913, 763, 725, 736, 723, 794]",False
+heldout-0260,heldout,random_odd,17648203907009792833,64,False,miller_grh_rational,composite,1,3951,2,,,6116,"[13780, 6301, 6083, 6116, 6141, 6012, 6021]",False
+heldout-0260,heldout,random_odd,17648203907009792833,64,False,miller_grh_conservative,composite,1,8192,2,,,6126,"[7769, 6331, 6302, 6034, 6126, 5968, 6016]",False
+heldout-0260,heldout,random_odd,17648203907009792833,64,False,sympy_isprime,composite,0,0,,,,6765,"[9886, 7666, 6765, 6908, 6617, 6375, 6385]",False
+heldout-0260,heldout,random_odd,17648203907009792833,64,False,fixed_base_screen,composite,1,0,2,,,6149,"[7017, 6149, 6154, 6320, 6044, 5995, 5955]",False
+heldout-0208,heldout,random_odd,3532473855,32,False,miller_grh_conservative,composite,0,0,,3,,845,"[2242, 968, 862, 845, 760, 758, 796]",False
+heldout-0208,heldout,random_odd,3532473855,32,False,miller_grh_rational,composite,0,0,,3,,819,"[1748, 954, 829, 819, 790, 801, 795]",False
+heldout-0208,heldout,random_odd,3532473855,32,False,fixed_base_screen,composite,0,0,,3,,988,"[2063, 1023, 988, 998, 987, 938, 970]",False
+heldout-0208,heldout,random_odd,3532473855,32,False,sympy_isprime,composite,0,0,,,,699,"[1871, 729, 691, 736, 661, 699, 626]",False
+heldout-0176,heldout,semiprime,12720251,24,False,fixed_base_screen,composite,1,0,2,,,1945,"[5405, 2213, 1945, 2071, 1874, 1902, 1859]",False
+heldout-0176,heldout,semiprime,12720251,24,False,miller_grh_conservative,composite,1,1152,2,,,1941,"[3861, 2221, 1941, 1923, 1894, 1882, 2115]",False
+heldout-0176,heldout,semiprime,12720251,24,False,miller_grh_rational,composite,1,556,2,,,1948,"[2279, 1988, 2087, 1869, 1936, 1936, 1948]",False
+heldout-0176,heldout,semiprime,12720251,24,False,sympy_isprime,composite,0,0,,,,2721,"[5240, 3331, 2802, 2678, 2713, 2721, 2718]",False
+exploratory-0000,exploratory,edge,-7,3,False,sympy_isprime,not_prime,0,0,,,,629,"[1873, 741, 584, 635, 548, 585, 629]",False
+exploratory-0000,exploratory,edge,-7,3,False,miller_grh_rational,not_prime,0,0,,,,635,"[1119, 651, 587, 635, 608, 655, 553]",False
+exploratory-0000,exploratory,edge,-7,3,False,miller_grh_conservative,not_prime,0,0,,,,557,"[661, 732, 586, 557, 526, 542, 557]",False
+exploratory-0000,exploratory,edge,-7,3,False,fixed_base_screen,not_prime,0,0,,,,753,"[926, 753, 771, 767, 696, 723, 706]",False
+exploratory-0103,exploratory,semiprime,246032184754757,48,False,miller_grh_rational,composite,1,2223,2,,,4625,"[10344, 4854, 4625, 4537, 4402, 4537, 4750]",False
+exploratory-0103,exploratory,semiprime,246032184754757,48,False,miller_grh_conservative,composite,1,4608,2,,,4522,"[5336, 4985, 4570, 4424, 4459, 4517, 4522]",False
+exploratory-0103,exploratory,semiprime,246032184754757,48,False,fixed_base_screen,composite,1,0,2,,,4513,"[5120, 4824, 4513, 4599, 4456, 4410, 4473]",False
+exploratory-0103,exploratory,semiprime,246032184754757,48,False,sympy_isprime,composite,0,0,,,,5514,"[7728, 5932, 5514, 5272, 5209, 16699, 5078]",False
+heldout-0020,heldout,pseudoprime,3825123056546413051,62,False,fixed_base_screen,probable_prime,7,0,,,,35489,"[51485, 37313, 34211, 38264, 35489, 34624, 35021]",True
+heldout-0020,heldout,pseudoprime,3825123056546413051,62,False,miller_grh_conservative,composite,36,7688,37,,,188236,"[207151, 191168, 188711, 187768, 182402, 188236, 185121]",False
+heldout-0020,heldout,pseudoprime,3825123056546413051,62,False,sympy_isprime,composite,0,0,,,,24522,"[27833, 24828, 24413, 24522, 23973, 25659, 23969]",False
+heldout-0020,heldout,pseudoprime,3825123056546413051,62,False,miller_grh_rational,composite,36,3708,37,,,185262,"[191503, 191928, 187951, 182633, 183251, 182432, 185262]",False
+heldout-0226,heldout,semiprime,200278148434423,48,False,miller_grh_rational,composite,1,2223,2,,,4416,"[9863, 4560, 4352, 4416, 4347, 4421, 4346]",False
+heldout-0226,heldout,semiprime,200278148434423,48,False,fixed_base_screen,composite,1,0,2,,,4339,"[5548, 4865, 4339, 4322, 4302, 4414, 4252]",False
+heldout-0226,heldout,semiprime,200278148434423,48,False,miller_grh_conservative,composite,1,4608,2,,,4379,"[4801, 4543, 4284, 4379, 4315, 4399, 4305]",False
+heldout-0226,heldout,semiprime,200278148434423,48,False,sympy_isprime,composite,0,0,,,,4967,"[7091, 5381, 4993, 4925, 4967, 4912, 4650]",False
+exploratory-0028,exploratory,prime,33247,16,True,fixed_base_screen,probable_prime,7,0,,,,3596,"[8852, 3831, 3623, 3596, 3453, 3578, 3532]",False
+exploratory-0028,exploratory,prime,33247,16,True,sympy_isprime,prime,0,0,,,,1191,"[2116, 1490, 1287, 1169, 1169, 1137, 1191]",False
+exploratory-0028,exploratory,prime,33247,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,71751,"[75279, 71932, 72020, 71751, 71251, 71575, 71675]",False
+exploratory-0028,exploratory,prime,33247,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,151622,"[154905, 153820, 151450, 151622, 150144, 152536, 151002]",False
+exploratory-0134,exploratory,random_odd,17363444339122283387,64,False,miller_grh_rational,composite,1,3951,2,,,5690,"[12187, 5815, 5705, 5563, 5587, 5662, 5690]",False
+exploratory-0134,exploratory,random_odd,17363444339122283387,64,False,sympy_isprime,composite,0,0,,,,6476,"[9400, 7441, 6476, 6527, 6374, 6248, 6243]",False
+exploratory-0134,exploratory,random_odd,17363444339122283387,64,False,fixed_base_screen,composite,1,0,2,,,5731,"[6900, 6015, 5768, 5663, 5731, 5695, 5648]",False
+exploratory-0134,exploratory,random_odd,17363444339122283387,64,False,miller_grh_conservative,composite,1,8192,2,,,5745,"[6340, 6127, 5730, 5622, 5794, 5624, 5745]",False
+exploratory-0005,exploratory,edge,3,2,True,fixed_base_screen,prime,0,0,,,,761,"[2441, 1087, 806, 751, 761, 757, 746]",False
+exploratory-0005,exploratory,edge,3,2,True,miller_grh_conservative,prime,0,0,,,,658,"[1795, 665, 658, 677, 633, 622, 588]",False
+exploratory-0005,exploratory,edge,3,2,True,sympy_isprime,prime,0,0,,,,585,"[1578, 719, 585, 542, 601, 544, 529]",False
+exploratory-0005,exploratory,edge,3,2,True,miller_grh_rational,prime,0,0,,,,656,"[1666, 649, 586, 582, 659, 667, 656]",False
+exploratory-0136,exploratory,random_odd,15388964152035178481,64,False,fixed_base_screen,composite,0,0,,7,,990,"[2792, 1189, 990, 967, 1009, 951, 960]",False
+exploratory-0136,exploratory,random_odd,15388964152035178481,64,False,miller_grh_rational,composite,0,0,,7,,815,"[2205, 833, 844, 779, 768, 815, 761]",False
+exploratory-0136,exploratory,random_odd,15388964152035178481,64,False,sympy_isprime,composite,0,0,,,,753,"[1389, 907, 753, 753, 738, 715, 661]",False
+exploratory-0136,exploratory,random_odd,15388964152035178481,64,False,miller_grh_conservative,composite,0,0,,7,,818,"[1801, 818, 857, 834, 762, 817, 780]",False
+exploratory-0083,exploratory,semiprime,2420814971,32,False,miller_grh_rational,composite,1,988,2,,,3081,"[8615, 3197, 3125, 3081, 3027, 3037, 3047]",False
+exploratory-0083,exploratory,semiprime,2420814971,32,False,miller_grh_conservative,composite,1,2048,2,,,3053,"[4460, 3466, 3030, 3033, 3053, 3033, 3151]",False
+exploratory-0083,exploratory,semiprime,2420814971,32,False,sympy_isprime,composite,0,0,,,,4081,"[7917, 5659, 4404, 4081, 4066, 3818, 3944]",False
+exploratory-0083,exploratory,semiprime,2420814971,32,False,fixed_base_screen,composite,1,0,2,,,3060,"[4186, 3135, 3121, 3045, 3031, 3060, 2970]",False
+exploratory-0062,exploratory,random_odd,12174145,24,False,miller_grh_rational,composite,0,0,,5,,751,"[2472, 836, 747, 724, 751, 767, 684]",False
+exploratory-0062,exploratory,random_odd,12174145,24,False,sympy_isprime,composite,0,0,,,,681,"[1831, 840, 688, 665, 648, 635, 681]",False
+exploratory-0062,exploratory,random_odd,12174145,24,False,fixed_base_screen,composite,0,0,,5,,923,"[2355, 1110, 947, 923, 871, 898, 905]",False
+exploratory-0062,exploratory,random_odd,12174145,24,False,miller_grh_conservative,composite,0,0,,5,,781,"[1134, 856, 828, 776, 737, 781, 745]",False
+exploratory-0119,exploratory,prime,11946835487615389391,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,44333086,"[44661603, 44935769, 43967647, 44242885, 44424620, 44333086, 43574671]",False
+exploratory-0119,exploratory,prime,11946835487615389391,64,True,fixed_base_screen,probable_prime,7,0,,,,38456,"[38990, 39979, 37842, 35541, 39595, 38248, 38456]",False
+exploratory-0119,exploratory,prime,11946835487615389391,64,True,sympy_isprime,prime,0,0,,,,44491,"[45395, 44491, 56011, 41720, 46036, 43825, 44064]",False
+exploratory-0119,exploratory,prime,11946835487615389391,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,21604546,"[20971226, 21763932, 21604546, 21145079, 21262841, 21616581, 21691541]",False
+exploratory-0006,exploratory,edge,4,3,False,miller_grh_conservative,composite,0,0,,2,,975,"[2922, 1211, 1585, 975, 715, 725, 712]",False
+exploratory-0006,exploratory,edge,4,3,False,miller_grh_rational,composite,0,0,,2,,763,"[1475, 1189, 1466, 763, 714, 757, 699]",False
+exploratory-0006,exploratory,edge,4,3,False,sympy_isprime,composite,0,0,,,,730,"[1475, 1106, 1154, 730, 626, 636, 594]",False
+exploratory-0006,exploratory,edge,4,3,False,fixed_base_screen,composite,0,0,,2,,1387,"[1933, 1432, 1421, 1387, 924, 890, 852]",False
+exploratory-0041,exploratory,random_odd,47625,16,False,miller_grh_rational,composite,0,0,,3,,768,"[2604, 1035, 1197, 735, 713, 768, 755]",False
+exploratory-0041,exploratory,random_odd,47625,16,False,fixed_base_screen,composite,0,0,,3,,954,"[2302, 940, 1067, 954, 1007, 886, 829]",False
+exploratory-0041,exploratory,random_odd,47625,16,False,miller_grh_conservative,composite,0,0,,3,,738,"[1719, 842, 738, 699, 736, 737, 741]",False
+exploratory-0041,exploratory,random_odd,47625,16,False,sympy_isprime,composite,0,0,,,,643,"[1978, 837, 671, 612, 634, 643, 637]",False
+exploratory-0090,exploratory,random_odd,2590737307,32,False,miller_grh_rational,composite,1,988,2,,,3266,"[10334, 3662, 3250, 3250, 3266, 3325, 3120]",False
+exploratory-0090,exploratory,random_odd,2590737307,32,False,sympy_isprime,composite,0,0,,,,4784,"[13980, 6150, 4784, 4580, 5268, 4181, 4101]",False
+exploratory-0090,exploratory,random_odd,2590737307,32,False,miller_grh_conservative,composite,1,2048,2,,,3211,"[5060, 3372, 3487, 3183, 3149, 3197, 3211]",False
+exploratory-0090,exploratory,random_odd,2590737307,32,False,fixed_base_screen,composite,1,0,2,,,3299,"[4204, 3493, 3346, 3299, 3189, 3123, 3188]",False
+heldout-0148,heldout,prime,47119,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,84148,"[87646, 82935, 82276, 87194, 84148, 86128, 81867]",False
+heldout-0148,heldout,prime,47119,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,175606,"[171610, 171701, 171547, 183240, 175606, 180681, 181085]",False
+heldout-0148,heldout,prime,47119,16,True,sympy_isprime,prime,0,0,,,,1354,"[2066, 1600, 1314, 1188, 1354, 1377, 1280]",False
+heldout-0148,heldout,prime,47119,16,True,fixed_base_screen,probable_prime,7,0,,,,3997,"[4510, 4207, 3892, 3997, 3889, 4062, 3886]",False
+exploratory-0116,exploratory,random_odd,170937272653585,48,False,miller_grh_rational,composite,0,0,,5,,834,"[2641, 1018, 834, 802, 867, 797, 783]",False
+exploratory-0116,exploratory,random_odd,170937272653585,48,False,fixed_base_screen,composite,0,0,,5,,1036,"[2532, 1233, 1092, 984, 927, 1036, 976]",False
+exploratory-0116,exploratory,random_odd,170937272653585,48,False,sympy_isprime,composite,0,0,,,,713,"[1935, 884, 741, 683, 713, 691, 647]",False
+exploratory-0116,exploratory,random_odd,170937272653585,48,False,miller_grh_conservative,composite,0,0,,5,,860,"[1403, 951, 854, 932, 860, 781, 759]",False
+exploratory-0124,exploratory,prime,12507134134358082509,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,24371103,"[24690906, 24005161, 24371103, 24365980, 24727456, 24211762, 24853358]",False
+exploratory-0124,exploratory,prime,12507134134358082509,64,True,sympy_isprime,prime,0,0,,,,50536,"[55041, 50505, 48794, 50536, 54107, 51532, 46640]",False
+exploratory-0124,exploratory,prime,12507134134358082509,64,True,fixed_base_screen,probable_prime,7,0,,,,43958,"[44719, 43958, 40058, 43144, 43988, 43436, 44704]",False
+exploratory-0124,exploratory,prime,12507134134358082509,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,50768539,"[50750056, 52005092, 50496827, 51565369, 50768539, 51479162, 50624367]",False
+exploratory-0079,exploratory,semiprime,1507802749,31,False,miller_grh_conservative,composite,1,1922,2,,,3412,"[9278, 3607, 3412, 3355, 3543, 3348, 3394]",False
+exploratory-0079,exploratory,semiprime,1507802749,31,False,fixed_base_screen,composite,1,0,2,,,3425,"[6066, 3888, 3603, 3375, 3363, 3329, 3425]",False
+exploratory-0079,exploratory,semiprime,1507802749,31,False,miller_grh_rational,composite,1,927,2,,,3500,"[6523, 4275, 3658, 3500, 3461, 3409, 3413]",False
+exploratory-0079,exploratory,semiprime,1507802749,31,False,sympy_isprime,composite,0,0,,,,5175,"[12547, 5916, 5412, 5175, 4813, 4586, 4533]",False
+heldout-0233,heldout,random_odd,215582850834261,48,False,miller_grh_conservative,composite,0,0,,3,,754,"[2736, 852, 776, 746, 754, 747, 751]",False
+heldout-0233,heldout,random_odd,215582850834261,48,False,fixed_base_screen,composite,0,0,,3,,949,"[2154, 1289, 1029, 917, 949, 878, 849]",False
+heldout-0233,heldout,random_odd,215582850834261,48,False,sympy_isprime,composite,0,0,,,,718,"[1861, 1530, 818, 676, 718, 704, 679]",False
+heldout-0233,heldout,random_odd,215582850834261,48,False,miller_grh_rational,composite,0,0,,3,,850,"[1816, 1351, 948, 776, 759, 850, 765]",False
+heldout-0239,heldout,prime,10856590747761199349,64,True,fixed_base_screen,probable_prime,7,0,,,,43373,"[53525, 42891, 43373, 44928, 43181, 42650, 44081]",False
+heldout-0239,heldout,prime,10856590747761199349,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,51321493,"[51321493, 52491739, 50969936, 51453589, 51157829, 52401672, 50802932]",False
+heldout-0239,heldout,prime,10856590747761199349,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,24482062,"[24250323, 25647614, 24412010, 25205828, 24600181, 24288812, 24482062]",False
+heldout-0239,heldout,prime,10856590747761199349,64,True,sympy_isprime,prime,0,0,,,,52483,"[52483, 53762, 76595, 52498, 51154, 51206, 50853]",False
+heldout-0174,heldout,semiprime,6651241,23,False,miller_grh_rational,composite,0,0,,2579,,1118,"[3935, 1141, 1118, 1262, 1118, 1033, 1062]",False
+heldout-0174,heldout,semiprime,6651241,23,False,sympy_isprime,composite,0,0,,,,2998,"[12919, 4480, 3480, 2998, 2971, 2887, 2928]",False
+heldout-0174,heldout,semiprime,6651241,23,False,fixed_base_screen,composite,0,0,,2579,,1312,"[10881, 1328, 1324, 1171, 1312, 1277, 1226]",False
+heldout-0174,heldout,semiprime,6651241,23,False,miller_grh_conservative,composite,0,0,,2579,,1096,"[1456, 1152, 1146, 1088, 1082, 1096, 1093]",False
+exploratory-0096,exploratory,prime,196836667354309,48,True,fixed_base_screen,probable_prime,7,0,,,,26386,"[33472, 26386, 26959, 25963, 26987, 25421, 25724]",False
+exploratory-0096,exploratory,prime,196836667354309,48,True,sympy_isprime,prime,0,0,,,,23447,"[27614, 30025, 25454, 23447, 22649, 22444, 23134]",False
+exploratory-0096,exploratory,prime,196836667354309,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,7833843,"[7838120, 7597876, 8110864, 7833843, 7685360, 7853539, 7708319]",False
+exploratory-0096,exploratory,prime,196836667354309,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,16020058,"[16204615, 16020058, 16817533, 15890934, 15925452, 16236568, 15786900]",False
+exploratory-0061,exploratory,random_odd,12117719,24,False,miller_grh_conservative,composite,0,0,,17,,909,"[2816, 1426, 1630, 853, 909, 808, 857]",False
+exploratory-0061,exploratory,random_odd,12117719,24,False,sympy_isprime,composite,0,0,,,,775,"[1605, 1171, 1426, 775, 727, 695, 699]",False
+exploratory-0061,exploratory,random_odd,12117719,24,False,fixed_base_screen,composite,0,0,,17,,1054,"[2173, 1653, 1742, 999, 1000, 1054, 1035]",False
+exploratory-0061,exploratory,random_odd,12117719,24,False,miller_grh_rational,composite,0,0,,17,,1129,"[1667, 1250, 1883, 1129, 1035, 879, 897]",False
+heldout-0206,heldout,random_odd,3630244237,32,False,sympy_isprime,composite,0,0,,,,4256,"[12065, 6198, 4807, 4206, 4217, 4256, 3978]",False
+heldout-0206,heldout,random_odd,3630244237,32,False,miller_grh_conservative,composite,1,2048,2,,,3238,"[6475, 3342, 3206, 3180, 3238, 3128, 3331]",False
+heldout-0206,heldout,random_odd,3630244237,32,False,miller_grh_rational,composite,1,988,2,,,3289,"[4237, 3388, 3330, 3289, 3131, 3200, 3089]",False
+heldout-0206,heldout,random_odd,3630244237,32,False,fixed_base_screen,composite,1,0,2,,,3239,"[3933, 3633, 3225, 3352, 3158, 3222, 3239]",False
+exploratory-0117,exploratory,prime,17200928538358368803,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,23650202,"[22938415, 23650202, 23991603, 23593240, 23765640, 23787806, 23437225]",False
+exploratory-0117,exploratory,prime,17200928538358368803,64,True,fixed_base_screen,probable_prime,7,0,,,,42890,"[44461, 41241, 43850, 42378, 42890, 41033, 44630]",False
+exploratory-0117,exploratory,prime,17200928538358368803,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,48831214,"[48831214, 47780390, 48178786, 49000919, 48629951, 49080661, 49376234]",False
+exploratory-0117,exploratory,prime,17200928538358368803,64,True,sympy_isprime,prime,0,0,,,,48590,"[51643, 46795, 47421, 52109, 48590, 57045, 44882]",False
+heldout-0220,heldout,prime,260190420777773,48,True,fixed_base_screen,probable_prime,7,0,,,,25709,"[29355, 27432, 25709, 24902, 24649, 24598, 25843]",False
+heldout-0220,heldout,prime,260190420777773,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,15613399,"[15416701, 15904243, 15613399, 15361289, 15333516, 15992090, 15866121]",False
+heldout-0220,heldout,prime,260190420777773,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,7674026,"[7674026, 7660238, 8010059, 7400471, 7327596, 7721808, 7712194]",False
+heldout-0220,heldout,prime,260190420777773,48,True,sympy_isprime,prime,0,0,,,,23726,"[29124, 24782, 23726, 22323, 22186, 23823, 23185]",False
+heldout-0144,heldout,prime,39341,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,86323,"[96748, 85815, 84996, 87877, 86740, 86323, 85005]",False
+heldout-0144,heldout,prime,39341,16,True,fixed_base_screen,probable_prime,7,0,,,,4151,"[5316, 4379, 4123, 4176, 4109, 4151, 4151]",False
+heldout-0144,heldout,prime,39341,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,181331,"[182728, 180315, 179682, 179545, 182737, 183989, 181331]",False
+heldout-0144,heldout,prime,39341,16,True,sympy_isprime,prime,0,0,,,,1292,"[2211, 1577, 1292, 1297, 1193, 1258, 1285]",False
+exploratory-0039,exploratory,random_odd,35789,16,False,miller_grh_rational,composite,0,0,,13,,901,"[2704, 913, 1038, 901, 900, 827, 853]",False
+exploratory-0039,exploratory,random_odd,35789,16,False,miller_grh_conservative,composite,0,0,,13,,951,"[1212, 1064, 1034, 951, 864, 824, 820]",False
+exploratory-0039,exploratory,random_odd,35789,16,False,fixed_base_screen,composite,0,0,,13,,1056,"[1456, 1178, 1274, 1056, 975, 1037, 1049]",False
+exploratory-0039,exploratory,random_odd,35789,16,False,sympy_isprime,composite,0,0,,,,830,"[1155, 865, 860, 830, 767, 706, 711]",False
+exploratory-0080,exploratory,semiprime,3845034569,32,False,miller_grh_rational,composite,1,988,2,,,3495,"[7044, 3783, 3537, 3362, 3355, 3495, 3373]",False
+exploratory-0080,exploratory,semiprime,3845034569,32,False,sympy_isprime,composite,0,0,,,,5212,"[9793, 6552, 5212, 5338, 4942, 4639, 4485]",False
+exploratory-0080,exploratory,semiprime,3845034569,32,False,fixed_base_screen,composite,1,0,2,,,3366,"[5297, 3972, 3571, 3366, 3335, 3296, 3260]",False
+exploratory-0080,exploratory,semiprime,3845034569,32,False,miller_grh_conservative,composite,1,2048,2,,,3397,"[5884, 3563, 3329, 3543, 3291, 3397, 3370]",False
+heldout-0214,heldout,prime,162807513066637,48,True,sympy_isprime,prime,0,0,,,,23577,"[27801, 26157, 25187, 23577, 23091, 23221, 22744]",False
+heldout-0214,heldout,prime,162807513066637,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,16369893,"[16468346, 16369893, 16717004, 16705469, 16261001, 15981987, 16126391]",False
+heldout-0214,heldout,prime,162807513066637,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,7916787,"[7722295, 7916787, 8065372, 8062696, 7754931, 7754388, 7935180]",False
+heldout-0214,heldout,prime,162807513066637,48,True,fixed_base_screen,probable_prime,7,0,,,,26573,"[26173, 26573, 27604, 27595, 25975, 25305, 27617]",False
+heldout-0200,heldout,semiprime,2323481261,32,False,miller_grh_rational,composite,1,988,2,,,3564,"[6396, 3807, 3644, 3456, 3508, 3564, 3529]",False
+heldout-0200,heldout,semiprime,2323481261,32,False,sympy_isprime,composite,0,0,,,,5261,"[8233, 6370, 5261, 4718, 4879, 4726, 6123]",False
+heldout-0200,heldout,semiprime,2323481261,32,False,miller_grh_conservative,composite,1,2048,2,,,3557,"[4502, 3490, 3619, 3557, 3548, 3432, 3661]",False
+heldout-0200,heldout,semiprime,2323481261,32,False,fixed_base_screen,composite,1,0,2,,,3583,"[4203, 3585, 3622, 3571, 3506, 3524, 3583]",False
+exploratory-0011,exploratory,edge,121,7,False,miller_grh_rational,composite,0,0,,11,,926,"[2105, 941, 865, 933, 926, 810, 862]",False
+exploratory-0011,exploratory,edge,121,7,False,sympy_isprime,composite,0,0,,,,774,"[1367, 914, 835, 774, 735, 730, 737]",False
+exploratory-0011,exploratory,edge,121,7,False,miller_grh_conservative,composite,0,0,,11,,897,"[1363, 1096, 940, 897, 835, 885, 890]",False
+exploratory-0011,exploratory,edge,121,7,False,fixed_base_screen,composite,0,0,,11,,1092,"[1566, 1094, 1092, 1151, 1013, 1049, 1006]",False
+exploratory-0077,exploratory,semiprime,1632761503,31,False,sympy_isprime,composite,0,0,,,,4570,"[8569, 6142, 4946, 4556, 4401, 4570, 4351]",False
+exploratory-0077,exploratory,semiprime,1632761503,31,False,miller_grh_conservative,composite,1,1922,2,,,3431,"[5766, 3431, 3544, 3539, 3363, 3353, 3203]",False
+exploratory-0077,exploratory,semiprime,1632761503,31,False,miller_grh_rational,composite,1,927,2,,,3593,"[3918, 3593, 3595, 3440, 3278, 3365, 4433]",False
+exploratory-0077,exploratory,semiprime,1632761503,31,False,fixed_base_screen,composite,1,0,2,,,3366,"[4064, 3453, 3536, 3347, 3366, 3213, 3287]",False
+exploratory-0003,exploratory,edge,1,1,False,miller_grh_conservative,not_prime,0,0,,,,695,"[1366, 722, 656, 582, 692, 695, 727]",False
+exploratory-0003,exploratory,edge,1,1,False,fixed_base_screen,not_prime,0,0,,,,789,"[1091, 827, 759, 760, 789, 789, 736]",False
+exploratory-0003,exploratory,edge,1,1,False,sympy_isprime,not_prime,0,0,,,,670,"[1021, 695, 793, 656, 645, 670, 605]",False
+exploratory-0003,exploratory,edge,1,1,False,miller_grh_rational,not_prime,0,0,,,,629,"[791, 676, 618, 675, 629, 580, 576]",False
+exploratory-0095,exploratory,prime,273030909250679,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,16546745,"[17049322, 16546745, 16280844, 16719946, 17127089, 16212424, 16271448]",False
+exploratory-0095,exploratory,prime,273030909250679,48,True,sympy_isprime,prime,0,0,,,,23677,"[27237, 24390, 23354, 25262, 23507, 23677, 22834]",False
+exploratory-0095,exploratory,prime,273030909250679,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,8018222,"[8085637, 7923713, 8156766, 8018222, 8216511, 7977190, 7879563]",False
+exploratory-0095,exploratory,prime,273030909250679,48,True,fixed_base_screen,probable_prime,7,0,,,,25851,"[46666, 25027, 25658, 27139, 26993, 25851, 25834]",False
+heldout-0183,heldout,random_odd,11004293,24,False,fixed_base_screen,composite,1,0,2,,,2128,"[4600, 2528, 2243, 2104, 2128, 1986, 2030]",False
+heldout-0183,heldout,random_odd,11004293,24,False,miller_grh_rational,composite,1,556,2,,,2102,"[3641, 2623, 2102, 2076, 2276, 2032, 2054]",False
+heldout-0183,heldout,random_odd,11004293,24,False,miller_grh_conservative,composite,1,1152,2,,,2144,"[2399, 2144, 2168, 2017, 2328, 2136, 1998]",False
+heldout-0183,heldout,random_odd,11004293,24,False,sympy_isprime,composite,0,0,,,,2999,"[18802, 4133, 3462, 2999, 2792, 2896, 2900]",False
+heldout-0154,heldout,semiprime,25021,15,False,miller_grh_rational,composite,1,218,2,,,1883,"[3990, 2030, 1883, 1824, 1973, 1816, 1683]",False
+heldout-0154,heldout,semiprime,25021,15,False,fixed_base_screen,composite,1,0,2,,,1861,"[2495, 1904, 1880, 1757, 1792, 1861, 1808]",False
+heldout-0154,heldout,semiprime,25021,15,False,sympy_isprime,composite,0,0,,,,1184,"[2372, 1370, 1173, 1187, 1148, 1184, 1174]",False
+heldout-0154,heldout,semiprime,25021,15,False,miller_grh_conservative,composite,1,450,2,,,1792,"[2208, 1760, 1760, 1780, 1792, 1860, 1805]",False
+heldout-0216,heldout,prime,184634896165813,48,True,fixed_base_screen,probable_prime,7,0,,,,26467,"[29384, 27338, 25984, 25490, 25296, 27034, 26467]",False
+heldout-0216,heldout,prime,184634896165813,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,7888674,"[7757655, 7994671, 7931775, 7524184, 7888674, 7959424, 7770843]",False
+heldout-0216,heldout,prime,184634896165813,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,16124404,"[16124404, 16585977, 15609777, 15750154, 15925709, 16333654, 16289670]",False
+heldout-0216,heldout,prime,184634896165813,48,True,sympy_isprime,prime,0,0,,,,24163,"[28874, 25571, 23794, 22436, 24163, 24311, 22739]",False
+exploratory-0081,exploratory,semiprime,2043801817,31,False,fixed_base_screen,composite,1,0,2,,,3396,"[5824, 3819, 3684, 3350, 3396, 3327, 3342]",False
+exploratory-0081,exploratory,semiprime,2043801817,31,False,miller_grh_conservative,composite,1,1922,2,,,3445,"[4714, 3649, 3549, 3445, 3357, 3310, 3419]",False
+exploratory-0081,exploratory,semiprime,2043801817,31,False,miller_grh_rational,composite,1,927,2,,,3427,"[3959, 4258, 3419, 3406, 3427, 3523, 3383]",False
+exploratory-0081,exploratory,semiprime,2043801817,31,False,sympy_isprime,composite,0,0,,,,4748,"[19106, 5549, 4748, 4775, 4514, 4464, 4387]",False
+heldout-0254,heldout,random_odd,16071289380579511585,64,False,miller_grh_rational,composite,0,0,,5,,855,"[1800, 973, 780, 774, 784, 855, 870]",False
+heldout-0254,heldout,random_odd,16071289380579511585,64,False,fixed_base_screen,composite,0,0,,5,,982,"[1490, 1142, 1019, 927, 964, 906, 982]",False
+heldout-0254,heldout,random_odd,16071289380579511585,64,False,miller_grh_conservative,composite,0,0,,5,,823,"[1085, 821, 832, 805, 840, 819, 823]",False
+heldout-0254,heldout,random_odd,16071289380579511585,64,False,sympy_isprime,composite,0,0,,,,752,"[1063, 758, 752, 676, 659, 788, 719]",False
+exploratory-0046,exploratory,prime,11235307,24,True,sympy_isprime,prime,0,0,,,,3145,"[5748, 4226, 3145, 3150, 2818, 3090, 2811]",False
+exploratory-0046,exploratory,prime,11235307,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,352393,"[369458, 355930, 352393, 345630, 350875, 349269, 362717]",False
+exploratory-0046,exploratory,prime,11235307,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,732921,"[750970, 732921, 719832, 740664, 714239, 712652, 745708]",False
+exploratory-0046,exploratory,prime,11235307,24,True,fixed_base_screen,probable_prime,7,0,,,,5804,"[6425, 5549, 5864, 5843, 5610, 5716, 5804]",False
+exploratory-0120,exploratory,prime,13708868898260386801,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,22112409,"[21477252, 21945200, 22471502, 21967922, 22150062, 22520786, 22112409]",False
+exploratory-0120,exploratory,prime,13708868898260386801,64,True,fixed_base_screen,probable_prime,7,0,,,,40767,"[40767, 41275, 40084, 40950, 39728, 41777, 39587]",False
+exploratory-0120,exploratory,prime,13708868898260386801,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,45307672,"[46523055, 44434273, 45307672, 46246758, 44541279, 45061350, 45755291]",False
+exploratory-0120,exploratory,prime,13708868898260386801,64,True,sympy_isprime,prime,0,0,,,,45218,"[48546, 44045, 44551, 42886, 45218, 47222, 53007]",False
+exploratory-0139,exploratory,random_odd,10380148388559180321,64,False,sympy_isprime,composite,0,0,,,,743,"[1577, 932, 743, 735, 732, 794, 722]",False
+exploratory-0139,exploratory,random_odd,10380148388559180321,64,False,fixed_base_screen,composite,0,0,,3,,1005,"[2578, 1005, 1114, 1016, 941, 943, 955]",False
+exploratory-0139,exploratory,random_odd,10380148388559180321,64,False,miller_grh_rational,composite,0,0,,3,,800,"[1421, 819, 1028, 786, 774, 779, 800]",False
+exploratory-0139,exploratory,random_odd,10380148388559180321,64,False,miller_grh_conservative,composite,0,0,,3,,832,"[983, 883, 796, 824, 877, 825, 832]",False
+heldout-0245,heldout,semiprime,13692512159696934017,64,False,fixed_base_screen,composite,1,0,2,,,6472,"[10152, 6804, 6456, 6497, 6382, 6472, 6372]",False
+heldout-0245,heldout,semiprime,13692512159696934017,64,False,miller_grh_conservative,composite,1,8192,2,,,6602,"[8463, 6979, 6731, 6602, 6507, 6495, 6555]",False
+heldout-0245,heldout,semiprime,13692512159696934017,64,False,miller_grh_rational,composite,1,3951,2,,,6603,"[7181, 6603, 6612, 6356, 6412, 6684, 6505]",False
+heldout-0245,heldout,semiprime,13692512159696934017,64,False,sympy_isprime,composite,0,0,,,,7018,"[10716, 7777, 7029, 6975, 7018, 6816, 6665]",False
+exploratory-0102,exploratory,semiprime,178650468121259,48,False,fixed_base_screen,composite,1,0,2,,,4670,"[6933, 5158, 4670, 4510, 4506, 4512, 4680]",False
+exploratory-0102,exploratory,semiprime,178650468121259,48,False,miller_grh_rational,composite,1,2223,2,,,4679,"[5659, 4865, 4700, 4520, 4642, 4340, 4679]",False
+exploratory-0102,exploratory,semiprime,178650468121259,48,False,miller_grh_conservative,composite,1,4608,2,,,4688,"[5117, 4704, 4688, 4497, 4730, 4590, 4584]",False
+exploratory-0102,exploratory,semiprime,178650468121259,48,False,sympy_isprime,composite,0,0,,,,5352,"[7462, 5700, 5455, 5352, 5207, 5279, 5207]",False
+heldout-0253,heldout,random_odd,14178032756854946543,64,False,fixed_base_screen,composite,1,0,2,,,6066,"[10140, 6387, 6180, 6007, 5938, 6066, 5947]",False
+heldout-0253,heldout,random_odd,14178032756854946543,64,False,miller_grh_conservative,composite,1,8192,2,,,6155,"[7487, 6294, 6060, 6286, 6126, 6052, 6155]",False
+heldout-0253,heldout,random_odd,14178032756854946543,64,False,miller_grh_rational,composite,1,3951,2,,,6159,"[6892, 6099, 6148, 6056, 6159, 6295, 6181]",False
+heldout-0253,heldout,random_odd,14178032756854946543,64,False,sympy_isprime,composite,0,0,,,,6848,"[8814, 7433, 6955, 6728, 6680, 6848, 6656]",False
+exploratory-0057,exploratory,semiprime,11481787,24,False,fixed_base_screen,composite,1,0,2,,,2137,"[3748, 2324, 2173, 2111, 2118, 2137, 2085]",False
+exploratory-0057,exploratory,semiprime,11481787,24,False,miller_grh_conservative,composite,1,1152,2,,,2175,"[3200, 2714, 2189, 2010, 2175, 2099, 1945]",False
+exploratory-0057,exploratory,semiprime,11481787,24,False,miller_grh_rational,composite,1,556,2,,,2098,"[2514, 2437, 2010, 2199, 2055, 2098, 2020]",False
+exploratory-0057,exploratory,semiprime,11481787,24,False,sympy_isprime,composite,0,0,,,,3200,"[6741, 3800, 3250, 3200, 2921, 2799, 2822]",False
+exploratory-0014,exploratory,pseudoprime,1373653,21,False,miller_grh_conservative,composite,4,882,5,,,3600,"[5990, 3856, 3600, 3427, 3571, 3590, 3644]",False
+exploratory-0014,exploratory,pseudoprime,1373653,21,False,sympy_isprime,composite,0,0,,,,3022,"[5267, 3903, 3179, 3022, 2698, 2800, 2778]",False
+exploratory-0014,exploratory,pseudoprime,1373653,21,False,miller_grh_rational,composite,4,426,5,,,3567,"[4611, 3487, 3762, 3567, 3509, 3535, 3738]",False
+exploratory-0014,exploratory,pseudoprime,1373653,21,False,fixed_base_screen,composite,3,0,5,,,3322,"[3778, 3343, 3303, 3322, 3161, 3158, 5220]",False
+exploratory-0127,exploratory,semiprime,13863836618027885837,64,False,sympy_isprime,composite,0,0,,,,6850,"[11742, 7970, 7061, 6850, 6798, 6629, 6532]",False
+exploratory-0127,exploratory,semiprime,13863836618027885837,64,False,miller_grh_conservative,composite,1,8192,2,,,6121,"[8907, 6313, 5997, 6007, 6193, 5921, 6121]",False
+exploratory-0127,exploratory,semiprime,13863836618027885837,64,False,miller_grh_rational,composite,1,3951,2,,,6005,"[7095, 6227, 6039, 6005, 5963, 5890, 5857]",False
+exploratory-0127,exploratory,semiprime,13863836618027885837,64,False,fixed_base_screen,composite,1,0,2,,,6088,"[6600, 6331, 6021, 5987, 6106, 6088, 5971]",False
+heldout-0171,heldout,prime,10181443,24,True,miller_grh_conservative,prime_under_grh,1151,1152,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,678546,"[757758, 678546, 675455, 686039, 678612, 675155, 650419]",False
+heldout-0171,heldout,prime,10181443,24,True,sympy_isprime,prime,0,0,,,,2957,"[5360, 4049, 3029, 2918, 2906, 2957, 2885]",False
+heldout-0171,heldout,prime,10181443,24,True,miller_grh_rational,prime_under_grh,555,556,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,328358,"[340128, 331650, 334742, 328358, 325597, 325388, 318685]",False
+heldout-0171,heldout,prime,10181443,24,True,fixed_base_screen,probable_prime,7,0,,,,5703,"[6491, 5563, 5935, 5900, 5703, 5643, 5369]",False
+exploratory-0066,exploratory,random_odd,11902305,24,False,miller_grh_rational,composite,0,0,,3,,783,"[1816, 760, 793, 783, 707, 818, 737]",False
+exploratory-0066,exploratory,random_odd,11902305,24,False,fixed_base_screen,composite,0,0,,3,,893,"[1392, 1068, 898, 846, 893, 877, 850]",False
+exploratory-0066,exploratory,random_odd,11902305,24,False,sympy_isprime,composite,0,0,,,,742,"[1056, 784, 742, 805, 696, 628, 635]",False
+exploratory-0066,exploratory,random_odd,11902305,24,False,miller_grh_conservative,composite,0,0,,3,,784,"[1017, 824, 714, 743, 776, 4794, 784]",False
+exploratory-0022,exploratory,prime,36523,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,162062,"[162062, 159989, 162580, 163411, 161150, 163140, 161740]",False
+exploratory-0022,exploratory,prime,36523,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,76012,"[75851, 76340, 76627, 76012, 75534, 77056, 75709]",False
+exploratory-0022,exploratory,prime,36523,16,True,sympy_isprime,prime,0,0,,,,1217,"[1797, 1557, 1228, 1212, 1217, 1190, 1147]",False
+exploratory-0022,exploratory,prime,36523,16,True,fixed_base_screen,probable_prime,7,0,,,,3765,"[4252, 3882, 3765, 3676, 3692, 3777, 3703]",False
+heldout-0201,heldout,semiprime,2369273083,32,False,sympy_isprime,composite,0,0,,,,5101,"[8887, 7098, 5450, 5101, 5101, 4802, 4595]",False
+heldout-0201,heldout,semiprime,2369273083,32,False,miller_grh_conservative,composite,1,2048,2,,,3468,"[5752, 3381, 3300, 3468, 3853, 3347, 4542]",False
+heldout-0201,heldout,semiprime,2369273083,32,False,miller_grh_rational,composite,1,988,2,,,3534,"[4954, 4614, 3217, 4036, 3477, 3534, 3296]",False
+heldout-0201,heldout,semiprime,2369273083,32,False,fixed_base_screen,composite,1,0,2,,,3658,"[5320, 3528, 3806, 3562, 3438, 3924, 3658]",False
+exploratory-0138,exploratory,random_odd,10373975827085800661,64,False,fixed_base_screen,composite,1,0,2,,,6376,"[10057, 7555, 6376, 6065, 6459, 6000, 6086]",False
+exploratory-0138,exploratory,random_odd,10373975827085800661,64,False,sympy_isprime,composite,0,0,,,,6908,"[9441, 8010, 6942, 6636, 6908, 6645, 6618]",False
+exploratory-0138,exploratory,random_odd,10373975827085800661,64,False,miller_grh_conservative,composite,1,8192,2,,,6418,"[19146, 6726, 6418, 6075, 6595, 6169, 5899]",False
+exploratory-0138,exploratory,random_odd,10373975827085800661,64,False,miller_grh_rational,composite,1,3951,2,,,6285,"[7638, 6419, 6797, 6285, 5988, 6187, 6014]",False
+heldout-0241,heldout,prime,14308482430564274489,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,23298770,"[23298770, 23279070, 23586758, 23209551, 24046329, 23158408, 23464270]",False
+heldout-0241,heldout,prime,14308482430564274489,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,49427204,"[48918476, 49028921, 49899558, 49891695, 49128925, 49875721, 49427204]",False
+heldout-0241,heldout,prime,14308482430564274489,64,True,sympy_isprime,prime,0,0,,,,48597,"[53622, 48597, 44665, 49638, 49444, 48260, 44622]",False
+heldout-0241,heldout,prime,14308482430564274489,64,True,fixed_base_screen,probable_prime,7,0,,,,42046,"[44319, 42046, 43802, 40564, 41206, 41075, 42172]",False
+heldout-0147,heldout,prime,41333,16,True,sympy_isprime,prime,0,0,,,,1205,"[2665, 1732, 1375, 1205, 1164, 1199, 1203]",False
+heldout-0147,heldout,prime,41333,16,True,fixed_base_screen,probable_prime,7,0,,,,4275,"[6116, 4561, 4257, 4242, 4375, 4167, 4275]",False
+heldout-0147,heldout,prime,41333,16,True,miller_grh_rational,prime_under_grh,246,247,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,83846,"[88652, 84216, 83893, 83846, 83256, 81602, 81310]",False
+heldout-0147,heldout,prime,41333,16,True,miller_grh_conservative,prime_under_grh,511,512,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,176296,"[176156, 178750, 176534, 176296, 176843, 171156, 171043]",False
+exploratory-0088,exploratory,random_odd,2338607537,32,False,sympy_isprime,composite,0,0,,,,761,"[1465, 843, 711, 761, 710, 763, 740]",False
+exploratory-0088,exploratory,random_odd,2338607537,32,False,fixed_base_screen,composite,0,0,,7,,981,"[1903, 1149, 1039, 927, 932, 981, 966]",False
+exploratory-0088,exploratory,random_odd,2338607537,32,False,miller_grh_rational,composite,0,0,,7,,857,"[1282, 787, 869, 938, 807, 829, 857]",False
+exploratory-0088,exploratory,random_odd,2338607537,32,False,miller_grh_conservative,composite,0,0,,7,,854,"[989, 900, 833, 844, 8947, 854, 803]",False
+heldout-0243,heldout,prime,18369067583451705359,64,True,miller_grh_conservative,prime_under_grh,8191,8192,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,44011571,"[41995849, 42673808, 42465844, 44011571, 44110958, 45675949, 44621667]",False
+heldout-0243,heldout,prime,18369067583451705359,64,True,miller_grh_rational,prime_under_grh,3950,3951,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,21248475,"[20669744, 20296386, 20955745, 21248475, 21433557, 21976043, 22575205]",False
+heldout-0243,heldout,prime,18369067583451705359,64,True,fixed_base_screen,probable_prime,7,0,,,,39576,"[38202, 36243, 38151, 39664, 39576, 40360, 41430]",False
+heldout-0243,heldout,prime,18369067583451705359,64,True,sympy_isprime,prime,0,0,,,,46423,"[47219, 43946, 48090, 46423, 45856, 46288, 49664]",False
+heldout-0255,heldout,random_odd,12352112145275378381,64,False,sympy_isprime,composite,0,0,,,,7217,"[21189, 9506, 8133, 7217, 7179, 7172, 7044]",False
+heldout-0255,heldout,random_odd,12352112145275378381,64,False,miller_grh_rational,composite,1,3951,2,,,6530,"[12105, 6916, 6433, 6680, 6530, 6330, 6350]",False
+heldout-0255,heldout,random_odd,12352112145275378381,64,False,miller_grh_conservative,composite,1,8192,2,,,6512,"[7782, 6833, 6633, 6454, 6512, 6431, 6443]",False
+heldout-0255,heldout,random_odd,12352112145275378381,64,False,fixed_base_screen,composite,1,0,2,,,6528,"[8087, 6857, 6576, 6528, 6456, 6360, 6473]",False
+exploratory-0072,exploratory,prime,2299509137,32,True,miller_grh_rational,prime_under_grh,987,988,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,2248714,"[2244726, 2274552, 2300852, 2311399, 2248714, 2203219, 2154663]",False
+exploratory-0072,exploratory,prime,2299509137,32,True,sympy_isprime,prime,0,0,,,,7449,"[10673, 9523, 7449, 7573, 6254, 6436, 6115]",False
+exploratory-0072,exploratory,prime,2299509137,32,True,fixed_base_screen,probable_prime,7,0,,,,19371,"[19879, 19910, 19371, 21166, 18769, 19312, 18711]",False
+exploratory-0072,exploratory,prime,2299509137,32,True,miller_grh_conservative,prime_under_grh,2047,2048,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,4766776,"[4820140, 4706299, 4775778, 4851555, 4766776, 4566876, 4581717]",False
+heldout-0218,heldout,prime,260897308182761,48,True,miller_grh_rational,prime_under_grh,2222,2223,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,6833336,"[6833336, 6711318, 6924818, 6890126, 6796567, 6741850, 6903045]",False
+heldout-0218,heldout,prime,260897308182761,48,True,sympy_isprime,prime,0,0,,,,23142,"[24413, 21995, 23627, 23142, 23328, 21579, 19965]",False
+heldout-0218,heldout,prime,260897308182761,48,True,fixed_base_screen,probable_prime,7,0,,,,24640,"[24640, 23509, 25966, 25675, 24337, 25131, 23926]",False
+heldout-0218,heldout,prime,260897308182761,48,True,miller_grh_conservative,prime_under_grh,4607,4608,,,GRH for Dirichlet L-functions; literature-to-code link not formalized,14018158,"[14218893, 13850124, 14442749, 14153452, 14018158, 13734554, 13968384]",False

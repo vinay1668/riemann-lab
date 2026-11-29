@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Inspect a number",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "riemann_lab",
+      "args": ["check", "341550071728321"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run the research experiment",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "riemann_lab",
+      "args": ["experiment"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
