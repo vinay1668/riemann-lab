@@ -49,7 +49,15 @@ def main() -> None:
     budget.add_argument("--target-dim", type=_positive, required=True)
     budget.add_argument("--spread", required=True, help="Assumed spread error, e.g. 3/100")
     budget.add_argument("--maps", type=_nonnegative, required=True, help="Maximum number of maps to select")
+    size = commands.add_parser("lcm-size", help="Bound packed bytes for lcm(1, ..., n)")
+    size.add_argument("n", type=_positive)
+    size.add_argument("--bytes", type=_nonnegative, help="Available unsigned payload bytes")
     args = parser.parse_args()
+    if args.command == "lcm-size":
+        from .lcm_size import size_report
+
+        print(json.dumps(size_report(args.n, args.bytes), indent=2))
+        return
     if args.command == "proof-compare":
         try:
             print(compare(args.proof, args.topic, args.modules))

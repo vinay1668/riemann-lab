@@ -101,3 +101,7 @@ The two few-translates lemmas have different names and trade off count against r
 ## 29 November 2026 · Public release
 
 Prepared the complete lab for publication with a detailed README, an MIT license, portable documentation paths and source links, and an initial privacy and credential audit. Retained original benchmark artifacts and their historical hashes. All 21 tests passed before publication. The audit record is in [PUBLICATION_AUDIT.md](PUBLICATION_AUDIT.md).
+
+## 2 December 2026 · Common-denominator storage
+
+Implemented lcm-size using the reported end-to-end Schoenfeld theorem. Compared against exact math.lcm for every positive N through 2,000 and exercised all three capacity verdicts. The theoretical contribution available to the tool is an all-range error guarantee. Practical demand and first implementation status remain open.

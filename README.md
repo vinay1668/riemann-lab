@@ -24,7 +24,7 @@ On Windows, activate the environment with `.venv\Scripts\Activate.ps1` in PowerS
 
 To open the project in VS Code, run `code .`. The `.vscode` folder includes tasks for tests and the primality experiment, plus optional Python debugger configurations.
 
-All experiments execute locally. Their runtime consists of Python computations. No API key, model subscription, or paid model calls are required. The test suite currently contains 21 tests. The integration test for proof comparison runs when the sibling Lean checkout is present and otherwise reports a skip.
+All experiments execute locally. Their runtime consists of Python computations. No API key, model subscription, or paid model calls are required. The test suite currently contains 23 tests. The integration test for proof comparison runs when the sibling Lean checkout is present and otherwise reports a skip.
 
 ## What we investigated and found
 
@@ -106,6 +106,20 @@ The experiment starts with 256 deterministic two-byte fixtures and selects 17 th
 The Lean proof's few-translates argument inspired the question about reducing coverage sets. The implementation uses its own elementary binary affine-span argument. Actual CI cost savings remain unmeasured.
 
 Read the [engineering notes](docs/ENGINEERING_FIELD_NOTES.md) and [saved experiment record](results/experiment-003/record.json).
+
+## Estimate the size of a common multiple before allocating it
+
+An exact arithmetic program may need a shared denominator divisible by every integer through N. The smallest such denominator is their least common multiple. To decide whether its packed unsigned representation fits in 181 GB, run:
+
+```bash
+python -m riemann_lab lcm-size 1000000000000 --bytes 181000000000
+```
+
+The interval is 180,331,143,345 through 180,342,616,878 bytes, so the answer is `fits`. If the capacity falls inside the interval below its upper endpoint, the answer is `undetermined`. These are serialized payload bytes. An arithmetic library's peak working memory requires a separate estimate.
+
+Each prime contributes one factor to the LCM for every power of that prime at most N. Taking natural logarithms gives exactly the Chebyshev function ψ(N). Schoenfeld's theorem bounds its distance from N for all real x ≥ 73.2. Divide by ln(2), round down and add one to obtain the bit length. The implementation encloses correctly rounded logarithms between adjacent decimals, uses exact rational arithmetic afterward, rounds the square root upward, and uses 3 as a lower bound for π. These choices widen the interval conservatively. Below N = 74 the command computes the LCM exactly.
+
+The published Lean check connects RH to the *all-input* Schoenfeld estimate, and proves the converse for the original estimate. Earlier work covered finite ranges. An individual LCM could always be computed by other means. This Python implementation has been tested against exact LCMs and has no local Lean verification. [End-to-end Lean verification](https://math.mit.edu/~drew/shortgrh/) · [Earlier finite-range results](https://arxiv.org/abs/1410.7015)
 
 ## Rank budget — a finite calculation from an intermediate proof step
 

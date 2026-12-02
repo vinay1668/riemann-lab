@@ -66,3 +66,7 @@ Experiment 003 and the novelty review are documented in [Engineering field notes
 ## Few translates in both editions
 
 At commit `72fead102f663d5c7a407964a13dc0cf9d977207`, compare the readable `IsSpread.exists_few_le_finrank_iSup_range` (line 479) with compact `exists_few_translates` (line 97). The budget calculation uses the shared spread definition and the readable rank identity `finrank_sup_range_add_finrank_comap` for finite-dimensional complex linear maps, specialized to positive dimensions with source dimension at most target dimension. It is a local derivation checked with Python tests. The statements, assumptions and prior work are recorded in the [budget walkthrough](SPAN_BUDGET.md). [Pinned readable source](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Spanning/SecondMoment/FewTranslates.lean#L395) · [Pinned compact source](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src/New/Heights/OneDeterminant.lean#L90)
+
+## Schoenfeld bound for LCM size
+
+The [independent verification report](https://math.mit.edu/~drew/shortgrh/) records the compact proof at 72fead10 combined with schoenfeld-rh-lean at 0e52d7b1. The theorem bounds |ψ(x) − x| strictly by √x ln²(x)/(8π) for real x ≥ 73.2. The reported equivalence with ordinary RH applies to this original universal statement. The Python command uses a weaker rounded enclosure on integer inputs. [Earlier finite-range work by Büthe](https://arxiv.org/abs/1410.7015).
