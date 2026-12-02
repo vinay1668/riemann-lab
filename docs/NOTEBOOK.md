@@ -105,3 +105,15 @@ Prepared the complete lab for publication with a detailed README, an MIT license
 ## 2 December 2026 · Common-denominator storage
 
 Implemented lcm-size using the reported end-to-end Schoenfeld theorem. Compared against exact math.lcm for every positive N through 2,000 and exercised all three capacity verdicts. The theoretical contribution available to the tool is an all-range error guarantee. Practical demand and first implementation status remain open.
+
+## 2 December 2026 · Resource-bound automation investigation
+
+Inspected the logarithmic bound machinery in the pinned Lean source, especially `HasLogUpper`, `HasLogLower`, arithmetic instances and `le_of_hasLogBound` in `grh/src/New/Reduction/Data/Magnitudes.lean`. These rules propagate bounds through products, powers, square roots and other expressions before comparing exponents. The compact edition contains 142 source lines referencing `D.le_of_hasLogBound` across 40 files. This is a source-text count at the existing pinned revision.
+
+A possible application is a developer tool for checking memory-saving claims against explicit input contracts. Worked through a model where the original allocation is `8*n*n` bytes and the revised allocation is `16*n*b + 8*n` bytes. Under `n >= 65536`, `b >= 1` and `b*b <= n`, we have `b <= sqrt(n) <= n/256`. Consequently the revised/original ratio is at most `2/256 + 1/65536 = 513/65536`, approximately 0.7828%. If `b = n`, that ratio exceeds two, illustrating why the contract matters.
+
+This derivation was checked with exact rational arithmetic and several boundary examples. It has no Lean verification in this lab. An application would need a separate justification that its allocation formulas describe the actual code and account for the memory being claimed.
+
+The resource-contract checker remains a proposal. The latest investigation added source analysis and a worked mathematical example. General resource-bound inference and certified resource analysis already exist. We have established neither worldwide novelty nor a practical capability that depends on the final RH theorem. Earlier descriptions overstated how closely these candidates matched the requested novelty criterion.
+
+Primary comparisons include [Resource Aware ML](https://www.raml.co/about/) and [Compositional Certified Resource Bounds](https://www.cs.yale.edu/homes/qcar/aaa/). The [pinned source component](https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/Data/Magnitudes.lean#L165) supplies the specific machinery considered for reuse. This investigation also inspected the near-isometry and second-moment spreading argument in FewTranslates.lean. Related sensor-selection methods already exist, including [FrameSense](https://arxiv.org/abs/1305.6292).
